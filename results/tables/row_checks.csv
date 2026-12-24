@@ -974,3 +974,9 @@
 1798122315_17,final,run_json,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
 1798122315_17,final,run_json,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=8.6 tt=8.618
 1798122315_17,final,run_json,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=15.15
+1798129423_2,final,run_json,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.012 set=1.0
+1798129423_2,final,run_json,shuttle_swung,ON,ok,total = profile + settle,True,T=12.012 st=0.0 tt=12.012
+1798129423_2,final,run_json,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798129423_2,final,run_json,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.1 tt=12.012
+1798129423_2,final,run_json,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1798129423_2,final,run_json,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=30.23

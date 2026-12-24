@@ -1,2 +1,2 @@
-﻿mass_g,rope_mm,trips,n_off,n_on,mm_off,mm_on,reduction_pct,ma_off,ma_on,settle_off,settle_on,total_off,total_on,faster_x,estimated_off,estimated_on,thr_values,note
-100,150,1,3,3,4.983333,0.727333,85.404682,3.892667,0.274333,7.861333,0,18.918,12.470667,1.517,,,1,
+﻿fw,mass_g,rope_mm,trips,n_off,n_on,mm_off,mm_on,reduction_pct,ma_off,ma_on,settle_off,settle_on,total_off,total_on,faster_x,estimated_off,estimated_on,thr_values,note
+Test_14,100,150,1,3,3,4.983333,0.727333,85.404682,3.892667,0.274333,7.861333,0,18.918,12.470667,1.517,,,1,
