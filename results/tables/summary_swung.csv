@@ -1,2 +1,2 @@
 ﻿mass_g,rope_mm,trips,n_off,n_on,a0_off,a0_on,still_at_off,still_at_on,faster_x,ma_off,ma_on,total_off,total_on,estimated_off,estimated_on,thr_values,note
-100,150,1,1,2,15.16,15.155,8.51,1.29,6.596899,0.928,0.273,8.532,10.979,,,1,v ปน (OFF 57.9 · ON 57.2–57.9 mm/s)
+100,150,1,2,2,15.145,15.155,12.415,1.29,9.624031,1.9385,0.273,12.424,10.979,,,1,v ปน (OFF 57.9–59.5 · ON 57.2–57.9 mm/s)
