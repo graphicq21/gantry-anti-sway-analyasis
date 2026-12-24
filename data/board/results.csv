@@ -1,2 +1,3 @@
 ﻿no,epoch,run_id,mode,mass_g,rope_mm,trial,dist_mm,vmax_mms,amax_mms2,profile_s,max_swing_moving_deg,max_swing_after_deg,settle_s,settle_type,total_s,thr_deg,final_err_mm,overshoot_mm,max_accel_mms2,end_reason,soft_limit,test,trips,swung,start_amp_deg,still_at_s
 1,1798129423,2,closed,100,150,1,295.0,58.1,800,12.012,25.258,0.282,0.000,measured,12.012,1.00,-0.23,6.33,800,ok,0,shuttle,1,1,30.23,2.10
+2,1798129534,3,closed,100,150,1,0.0,65.0,800,0.000,30.227,25.300,3.976,measured,3.976,1.00,3.14,21.46,800,ok,0,damp,0,0,30.23,2.11
