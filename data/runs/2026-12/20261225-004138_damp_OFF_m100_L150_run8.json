@@ -1,0 +1,162 @@
+{
+  "format": "gantry-run/1",
+  "uid": "1798134098_8",
+  "name": "20261225-004138_damp_OFF_m100_L150_run8",
+  "demo": false,
+  "time": {
+    "epoch": 1798134098,
+    "local": "2026-12-25T00:41:38+07:00",
+    "utc": "2026-12-24T17:41:38Z",
+    "meaning": "board record time = end of run"
+  },
+  "result": {
+    "i": 9,
+    "ep": 1798134098,
+    "run": 8,
+    "mode": 0,
+    "set": 1,
+    "end": 0,
+    "sl": 0,
+    "m": 100,
+    "r": 150,
+    "tr": 3,
+    "d": 0,
+    "v": 65,
+    "a": 800,
+    "T": 0,
+    "mm": 30.486,
+    "ma": 28.706,
+    "st": 20.412,
+    "tt": 20.412,
+    "fe": 0,
+    "ov": 0.01,
+    "th": 1,
+    "ac": 1748,
+    "o": 4,
+    "n": 0,
+    "a0": 30.49,
+    "sa": 20.41
+  },
+  "labels": {
+    "test": "damp",
+    "anti_sway": "OFF",
+    "swung": false,
+    "sync": false,
+    "wait": false,
+    "settle_type": "measured",
+    "end_reason": "ok",
+    "mass_g": 100,
+    "rope_mm": 150,
+    "trips": 0,
+    "trial": 3
+  },
+  "command": {
+    "mode": 0,
+    "damp": 1,
+    "mass": "100",
+    "rope": "150",
+    "trial": 3,
+    "vmax": "70",
+    "amax": "800",
+    "thr": "1",
+    "hold": "1",
+    "tout": "40",
+    "tgt": 162.5
+  },
+  "config": {
+    "spm": 160,
+    "smin": -5,
+    "smax": 330,
+    "com": 1.6,
+    "z1": 0.95,
+    "wc": 0.5,
+    "z2": 0.9,
+    "alim": 800,
+    "vlim": 480,
+    "axis": 3,
+    "ginv": 0,
+    "dinv": 0,
+    "lim": 1,
+    "ppr": 800,
+    "rpm": 780,
+    "emar": 20,
+    "ts": 1,
+    "swmax": 80,
+    "auto": 1,
+    "av": [
+      -0.03,
+      -0.041,
+      0.999
+    ],
+    "cv": 16,
+    "cal": [
+      [
+        200,
+        150,
+        207,
+        196,
+        100
+      ],
+      [
+        100,
+        150,
+        163,
+        161,
+        100
+      ],
+      [
+        500,
+        150,
+        151,
+        154,
+        100
+      ],
+      [
+        500,
+        200,
+        232,
+        241,
+        100
+      ],
+      [
+        100,
+        200,
+        149,
+        204,
+        100
+      ]
+    ]
+  },
+  "config_source": "run_start",
+  "trace": {
+    "file": "20261225-004138_damp_OFF_m100_L150_run8.csv",
+    "rows": 1072,
+    "rate_hz": 50,
+    "duration_s": 21.402,
+    "t0_wall_epoch": 1798134077.13,
+    "first_seen_wall_epoch": 1798134077.269,
+    "columns": [
+      "t_s",
+      "x_mm",
+      "v_mms",
+      "theta_deg",
+      "omega_dps",
+      "amp_deg",
+      "a_mms2",
+      "state",
+      "leg",
+      "parked",
+      "to_a",
+      "theta_y_deg",
+      "amp_y_deg"
+    ]
+  },
+  "source": {
+    "web_build": "Code_16",
+    "protocol": 12,
+    "firmware_b1": "Code_16",
+    "firmware_source": "run_start",
+    "exported_at": "2026-12-25T00:41:48+07:00",
+    "exporter": "web-github"
+  }
+}
