@@ -1,4 +1,5 @@
-# ข้อมูลใหม่เข้า repo (หน้าเว็บส่งขึ้นมา / UPLOAD_DATA.bat / แก้สคริปต์ / มีคนแก้ results/ เอง) → ทดสอบตัวเอง → คำนวณผลใหม่ทั้งหมด → commit results/ ให้เอง
+# ข้อมูลใหม่เข้า repo (หน้าเว็บส่งขึ้นมา / UPLOAD_DATA.bat / แก้สคริปต์ / มีคนแก้ results/ เอง) → ทดสอบตัวเอง → คำนวณผลใหม่ทั้งหมด → commit results/ + results_quick/ ให้เอง
+# results_quick/ = ฉบับอ่านเร็ว (มีผลกี่รอบก็อัปเดต) · results/ = รายงานเต็ม · อันไหนพัง อีกอันยังอัปเดตได้
 # ผลใน results/ สร้างจาก data/ ด้วยสคริปต์ใน analysis/ บนเครื่องสะอาดของ GitHub และเก็บ log ไว้ทุกครั้ง
 # (ระบบนี้เจ้าของ repo แก้ได้เอง จึงไม่ใช่ "คนกลางอิสระ" — แต่ใครก็รันซ้ำแล้วเทียบผลได้)
 name: analyze
@@ -10,6 +11,7 @@ on:
       - 'data/**'
       - 'analysis/**'
       - 'results/**'              # มีคนแก้ผลเองด้วยมือ → สร้างใหม่ทับให้ตรงกับข้อมูล (commit ของบอทมี [skip ci] จึงไม่วนซ้ำ)
+      - 'results_quick/**'
       - '.github/workflows/analyze.yml'
   workflow_dispatch:
 
@@ -36,22 +38,32 @@ jobs:
           cache-dependency-path: analysis/requirements.txt
 
       - name: install (เวอร์ชันที่ล็อกไว้)
+        id: install
         run: pip install -r analysis/requirements.txt
 
+      - name: quick (data/ -> results_quick/ ฉบับอ่านเร็ว)
+        run: |
+          python analysis/quick_report.py --selftest
+          python analysis/quick_report.py
+
       - name: self-tests (ต้องผ่านก่อนถึงจะสร้างรายงาน)
+        id: selftest
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           python analysis/stats.py
           python analysis/metrics.py
 
       - name: analyse (data/ -> results/)
+        if: ${{ !cancelled() && steps.selftest.outcome == 'success' }}
         run: python analysis/make_report.py
 
-      - name: commit results/
+      - name: commit results/ + results_quick/
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A results
-          if git diff --cached --quiet; then echo "results/ ไม่เปลี่ยน"; exit 0; fi
+          for d in results results_quick; do if [ -d "$d" ]; then git add -A "$d"; fi; done
+          if git diff --cached --quiet; then echo "ผลไม่เปลี่ยน"; exit 0; fi
           git commit -m "ผลวิเคราะห์อัตโนมัติจากข้อมูลล่าสุด (${GITHUB_SHA::7}) [skip ci]"
           for i in 1 2 3; do
             if git pull --rebase; then

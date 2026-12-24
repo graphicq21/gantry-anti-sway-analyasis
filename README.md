@@ -4,7 +4,8 @@ repo นี้คือ **สมุดบันทึกการทดลอง
 เทียบ **ปิดระบบกันแกว่ง (OFF, open-loop)** กับ **เปิดระบบกันแกว่ง (ON, closed-loop)** ที่มวล 100/200/500 g × เชือก 15/20/25 cm
 ใน 3 แบบการทดลอง: วิ่งไป-กลับเริ่มจากนิ่ง · วิ่งไป-กลับออกตัวตอนแกว่ง · แกว่งก่อนแล้วสั่งหยุดอยู่กับที่
 
-- 📄 **ผลล่าสุด (อ่านอันนี้ก่อน): [`results/REPORT.md`](results/REPORT.md)** — ตาราง OFF vs ON + สถิติ + รูป + การตรวจข้อมูล (สร้างอัตโนมัติ)
+- ⚡ **ผลล่าสุดแบบอ่านเร็ว (อ่านอันนี้ก่อน): [`results_quick/`](results_quick/README.md)** — เปิดระบบแล้วดีขึ้นกี่เท่า + กราฟ · อัปเดตทุกครั้งที่ส่งผล แม้มีแค่รอบเดียว
+- 📄 **รายงานเต็ม: [`results/REPORT.md`](results/REPORT.md)** — ตาราง OFF vs ON + สถิติ + รูป + การตรวจข้อมูล (สร้างอัตโนมัติ)
 - 📖 ความหมายของทุกคอลัมน์/ไฟล์: [`data/README.md`](data/README.md) · ข้อมูลเก่าก่อนมีระบบนี้: [`data/legacy/README.md`](data/legacy/README.md)
 
 ## ข้อมูลเข้ามายังไง
@@ -47,7 +48,9 @@ analysis/                โค้ดวิเคราะห์ (Python: numpy,
   metrics.py             คำนวณค่าใหม่จากกราฟรายรอบ + เช็กฟิสิกส์ (คาบ, ความหน่วง, สเกลมุม) + ทดสอบตัวเอง
   stats.py               สถิติ (mean/SD/CI, Welch t-test, Hedges g, ช่วงเชื่อมั่นของอัตราส่วน) + ทดสอบตัวเอง
   make_report.py         สร้าง results/ ทั้งหมด (จุดเริ่มต้นเดียว)
+  quick_report.py        สร้าง results_quick/ (ฉบับอ่านเร็ว)
   fonts/                 ฟอนต์ไทย IBM Plex Sans Thai (OFL) ให้รูปออกมาเหมือนกันทุกเครื่อง
+results_quick/           สร้างอัตโนมัติเหมือนกัน (ห้ามแก้มือ): README.md = ผลฉบับอ่านเร็ว, summary.csv, figures/*.png
 results/                 สร้างอัตโนมัติโดย GitHub Actions (ห้ามแก้มือ): REPORT.md, tables/*.csv, figures/*.png
 tools/import_zip.py      นำเข้า ZIP จากหน้าเว็บ (UPLOAD_DATA.bat เรียกตัวนี้)
 .github/workflows/       GitHub Actions: data/ analysis/ หรือ results/ เปลี่ยน → ทดสอบตัวเอง → สร้าง results/ ใหม่ → commit
