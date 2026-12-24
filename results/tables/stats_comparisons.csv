@@ -1,1 +1,4 @@
 ﻿scope,test,cond,fw,mass_g,rope_mm,trips,thr_deg,hold_s,sync,metric,metric_th,unit,role,n_off,mean_off,sd_off,ci_lo_off,ci_hi_off,n_on,mean_on,sd_on,ci_lo_on,ci_hi_on,diff,pct_red,pct_red_lo,pct_red_hi,ratio,ratio_lo,ratio_hi,t,df,p,g,estimated_off,estimated_on,welch_why,ci_why,mix_note
+main,damp,100 g · 15 cm,,100,150,,,,,settle_s,เวลาจนนิ่ง (นับจากสั่ง),s,main,1,12.384,,,,0,,,,,,,,,,,,,,,,,,n<2,n<2,
+main,damp,100 g · 15 cm,,100,150,,,,,max_swing_moving_deg,มุมตอนเริ่ม (เช็กว่าเริ่มพอ ๆ กัน),°,balance,1,10.068,,,,0,,,,,,,,,,,,,,,,,,n<2,,
+main,damp,100 g · 15 cm,,100,150,,,,,overshoot_mm,รถออกห่างจุดเดิมไกลสุด (ดูฝั่ง ON),mm,desc,1,0.0,,,,0,,,,,,,,,,,,,,,,,,แสดงค่าอย่างเดียว,,
