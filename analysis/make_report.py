@@ -955,8 +955,9 @@ def _build_into(data_dir, out_dir, include_demo=False):
     R = ds.runs
     base = data_dir.parent
     M = R[R['in_main']].copy() if len(R) else R.copy()
+    M['fw'] = M['firmware_b1'].fillna('(ไม่ระบุ)').astype(str) if len(M) else []   # คีย์จัดกลุ่มเมื่อมีป้ายเฟิร์มแวร์มากกว่า 1 แบบ (ดู group_keys)
     legacy = R[(R['source_kind'] == 'legacy') | R['era'].isin(gd.SIDE_ERAS)].copy() if len(R) else R.copy()
-    fw_split = len(set(M['firmware_b1'].fillna('(ไม่ระบุ)'))) > 1 if len(M) else False
+    fw_split = len(set(M['fw'])) > 1
     chk, qual, phys = run_trace_checks(R, base) if len(R) else (pd.DataFrame(columns=CHK_COLS), pd.DataFrame(columns=['uid']),
                                                                  pd.DataFrame(columns=PHYS_COLS))
     good = set()
@@ -1151,14 +1152,14 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
         w('- ⚠️ **ไฟล์ข้อมูลเก่าถูกแก้/บันทึกใหม่** (sha256 ไม่ตรงกับที่บันทึกไว้): %s → แถวของไฟล์นี้ถูกจัดเป็นยุค "ไม่รู้"'
           % ', '.join('`%s`' % f for f in ds.legacy_hash_bad))
     if not len(R):
-        w('- ยังไม่มีข้อมูลการทดลองเลยใน `%s` → ทดลองแล้วกดส่งขึ้น GitHub จากหน้าเว็บ (Code_16) หรือดับเบิลคลิก `UPLOAD_DATA.bat`' % data_label(data_dir))
+        w('- ยังไม่มีข้อมูลการทดลองเลยใน `%s` → ทดลองแล้วกดส่งขึ้น GitHub จากหน้าเว็บ (Code_16 ขึ้นไป) หรือดับเบิลคลิก `UPLOAD_DATA.bat`' % data_label(data_dir))
     elif not nmain:
-        w('- **ยังไม่มีผลการทดลองหลัก** (ไฟล์รอบใน `data/runs/` ที่บันทึกผ่าน Code_16 พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ) '
+        w('- **ยังไม่มีผลการทดลองหลัก** (ไฟล์รอบใน `data/runs/` ที่บันทึกผ่านเว็บ Code_16 ขึ้นไป พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ) '
           '→ ตารางหลักหัวข้อ 2–4 ยังว่าง')
     else:
         tr_n = int(M['has_trace'].sum())
         a_, b_ = ep_range(M)
-        w('- ข้อมูลหลัก %d รอบ (valid · บันทึกผ่าน Code_16 พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ: %s) ช่วง %s → %s · มีกราฟรายรอบ %d รอบ'
+        w('- ข้อมูลหลัก %d รอบ (valid · บันทึกผ่านเว็บ Code_16 ขึ้นไป พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ: %s) ช่วง %s → %s · มีกราฟรายรอบ %d รอบ'
           % (nmain, ', '.join('`%s`' % x for x in sorted(set(M['firmware_b1'].dropna()))), a_, b_, tr_n))
     for k, metric, word in (('still', 'max_swing_moving_deg', 'แกว่งสูงสุดตอนวิ่ง'), ('still', 'total_s', 'เวลารวมออกตัว→นิ่ง'),
                             ('swung', 'still_at_s', 'หยุดแกว่งที่'), ('damp', 'settle_s', 'เวลาจนนิ่ง')):
@@ -1253,7 +1254,7 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
     # ---- สิ่งที่ยังขาด (บอกตรง ๆ ว่าตารางไหนยังทำไม่ได้ เพราะอะไร)
     miss = []
     if ds.counts.get('run_json', 0) == 0:
-        miss.append('ยังไม่มีไฟล์ผลรายรอบ `data/runs/*.json` จากเว็บ Code_16 → ยังไม่มีข้อมูลหลัก')
+        miss.append('ยังไม่มีไฟล์ผลรายรอบ `data/runs/*.json` จากเว็บ Code_16 ขึ้นไป → ยังไม่มีข้อมูลหลัก')
     if nmain and int(M['has_trace'].sum()) == 0:
         miss.append('ข้อมูลหลักยังไม่มีกราฟรายรอบเลย → หัวข้อ 5.2 และ 6 ยังว่าง (ต้องเปิดหน้าเว็บค้างไว้ตอนทดลอง)')
     for k in ('still', 'swung', 'damp'):
@@ -1330,7 +1331,7 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
         if fw_split:
             w('- ⚠️ มีป้ายเฟิร์มแวร์มากกว่า 1 แบบ → ตารางหลักแยกตามเฟิร์มแวร์ด้วย (ไม่เอาต่างรุ่นมาเฉลี่ยรวมกัน)')
     else:
-        w('ยังไม่มี — สิ่งที่ต้องมีเพื่อให้ตารางหลักมีตัวเลข: ทดลองด้วยเฟิร์มแวร์ final (Test_14) โดย **เปิดหน้าเว็บ Code_16 ค้างไว้ระหว่างทดลอง** '
+        w('ยังไม่มี — สิ่งที่ต้องมีเพื่อให้ตารางหลักมีตัวเลข: ทดลองด้วยเฟิร์มแวร์ final (Test_14 / Code_17) โดย **เปิดหน้าเว็บ Code_16 ขึ้นไป ค้างไว้ระหว่างทดลอง** '
           '(เว็บจะจำป้ายเฟิร์มแวร์ + คำสั่ง + ค่าตั้ง + กราฟของรอบนั้น) ทั้ง **ปิด (OFF)** และ **เปิด (ON)** ระบบ ในมวล/เชือก/จำนวนรอบเดียวกัน '
           'อย่างน้อยฝั่งละ 2 รอบ (ถึงจะมี SD/ช่วงเชื่อมั่น/p-value) แนะนำฝั่งละ ≥ 3–5 รอบ แล้วส่งขึ้น GitHub จากหน้าเว็บ หรือ `UPLOAD_DATA.bat`')
     w('')
@@ -1399,7 +1400,7 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
         w('')
         frk = [x for x in FR if x['test'] == k]
         if not S[k] and not frk:
-            w('_ยังไม่มีข้อมูลหลักของการทดลองแบบนี้_ (ต้องมีรอบที่จบแบบนิ่งแล้ว/หมดเวลา และบันทึกผ่าน Code_16 พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ)')
+            w('_ยังไม่มีข้อมูลหลักของการทดลองแบบนี้_ (ต้องมีรอบที่จบแบบนิ่งแล้ว/หมดเวลา และบันทึกผ่านเว็บ Code_16 ขึ้นไป พร้อมป้ายเฟิร์มแวร์ตอนเริ่มรอบ)')
             w('')
             continue
         if S[k]:
