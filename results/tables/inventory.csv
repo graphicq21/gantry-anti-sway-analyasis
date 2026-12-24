@@ -45,7 +45,7 @@ legacy,v9_or_t10,shuttle_swung,100,200,ON,4,3,0,0,0
 legacy,v9_or_t10,shuttle_swung,200,150,ON,3,0,0,0,0
 legacy,v9_or_t10,shuttle_swung,200,200,ON,4,4,0,0,0
 run_json,final,damp,100,150,OFF,3,2,2,3,1
-run_json,final,damp,100,150,ON,2,2,2,2,0
+run_json,final,damp,100,150,ON,3,3,3,3,0
 run_json,final,shuttle_still,100,150,OFF,4,3,3,4,1
 run_json,final,shuttle_still,100,150,ON,3,3,3,3,0
 run_json,final,shuttle_swung,100,150,OFF,3,2,2,3,1
