@@ -49,4 +49,4 @@ run_json,final,damp,100,150,ON,7,7,7,7,0
 run_json,final,shuttle_still,100,150,OFF,4,3,3,4,1
 run_json,final,shuttle_still,100,150,ON,3,3,3,3,0
 run_json,final,shuttle_swung,100,150,OFF,4,2,2,4,1
-run_json,final,shuttle_swung,100,150,ON,4,4,4,4,0
+run_json,final,shuttle_swung,100,150,ON,5,5,5,5,0
