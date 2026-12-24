@@ -26,13 +26,12 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import gantry_data as gd  # noqa: E402
 import make_report as mr  # noqa: E402
-from make_report import INK, INK2, OFF_C, ON_C, fin, js_fixed, js_num, plt  # noqa: E402
+from make_report import ANGLE_SPAN, INK, INK2, OFF_C, ON_C, angle_groups, fin, js_fixed, js_num, plt  # noqa: E402
 
 REPO = HERE.parent
 NAN = float('nan')
-SAME_FW = {'Test_14': 'Code_16', 'Code_15': 'Code_16', 'Code_16': 'Code_16'}   # Board1 ของ 3 รุ่นนี้ = โค้ดเดียวกันทุกบรรทัด
-ANGLE_SPAN = 1.2          # มุมเริ่มในกลุ่มเดียวกันต่างกันได้ไม่เกิน 20% ของมุมที่เล็กสุด
 ANGLE_WARN = 0.10         # มุมเริ่มเฉลี่ย ปิด/เปิด ต่างกันเกินนี้ = เตือน
+SPREAD, SPREAD_MIN = 1.5, 0.5   # ค่าในฝั่งเดียวกันต่างกันเกิน 1.5 เท่า (และเกิน 0.5 หน่วย) = กระจายมาก
 GOOD_N = 3                # ฝั่งละกี่รอบถึงเรียกว่า "ดี"
 OPEN_N = 3                # โชว์กี่หัวข้อแรกแบบกางไว้ (ที่เหลือพับ แต่ยังอยู่ครบ)
 
@@ -59,9 +58,7 @@ def end_txt(r):
 
 # ================================================================== จัดกลุ่ม + จับคู่
 def family(fw):
-    if fw is None or (isinstance(fw, float) and math.isnan(fw)) or not str(fw).strip():
-        return 'ไม่ระบุรุ่น'
-    return SAME_FW.get(str(fw).strip(), str(fw).strip())
+    return gd.family(fw) or 'ไม่ระบุรุ่น'          # Test_14 / Code_15 / Code_16 = Board1 ตัวเดียวกัน (ดู gd.SAME_FW)
 
 
 def prepare(R):
@@ -75,17 +72,6 @@ def prepare(R):
     N['a0'] = np.where(N['kind'] == 'damp', N['max_swing_moving_deg'].where(a0.isna(), a0), a0)
     N.loc[N['kind'] == 'still', 'a0'] = np.nan
     return N
-
-
-def angle_groups(a):
-    """มุมเริ่ม (list) → หมายเลขกลุ่ม: เรียงจากน้อยไปมาก ขึ้นกลุ่มใหม่เมื่อเกิน ANGLE_SPAN เท่าของตัวแรกในกลุ่ม · ไม่รู้มุม = -1"""
-    order = sorted((v, i) for i, v in enumerate(a) if fin(v))
-    out, g, first = [-1] * len(a), -1, None
-    for v, i in order:
-        if first is None or v > first * ANGLE_SPAN + 1e-9:
-            g, first = g + 1, v
-        out[i] = g
-    return out
 
 
 def _key(v):
@@ -210,9 +196,32 @@ def compare(g):
     return out
 
 
+def spread(g):
+    """ฝั่งที่ค่าหลักของแต่ละรอบต่างกันเกิน SPREAD เท่า (และเกิน SPREAD_MIN หน่วย) → [(ชื่อฝั่ง, ต่ำสุด, สูงสุด, หน่วย)]
+    ค่าเฉลี่ยของฝั่งแบบนี้ขึ้นกับว่าบังเอิญได้รอบแบบไหนมากกว่ากัน → ต้องบอกเป็นช่วง"""
+    m = compare(g)[0]
+    return [(w, min(v), max(v), m['unit']) for w, v in ((SIDE[0], m['voff']), (SIDE[1], m['von']))
+            if len(v) >= 2 and max(v) > SPREAD * min(v) and max(v) - min(v) > SPREAD_MIN]
+
+
+def main_txt(g):
+    """ผลต่างของค่าหลัก · ฝั่งปิดระบบกระจายมาก → บอกเป็นช่วงจากรอบต่ำสุดถึงสูงสุด แทนตัวเลขจากค่าเฉลี่ยตัวเดียว"""
+    m = compare(g)[0]
+    for side, lo, hi, _ in spread(g):
+        if side == SIDE[0] and m['txt'].startswith('เร็วขึ้น') and fin(m['on']) and lo > max(m['on'], 0.1):
+            c = max(m['on'], 0.1)
+            return 'เร็วขึ้น %s–%s เท่า' % (js_fixed(lo / c, 1), js_fixed(hi / c, 1))
+    return m['txt']
+
+
 def level(g):
     n = min(len(g['off']), len(g['on']))
-    return 'ดี' if n >= GOOD_N else 'พอใช้' if n == 2 else 'เบื้องต้น'
+    return 'พอใช้' if n >= 2 and (n < GOOD_N or spread(g)) else 'ดี' if n >= GOOD_N else 'เบื้องต้น'
+
+
+def level_why(g):
+    lv = level(g)
+    return 'ทำซ้ำครบแล้ว แต่ผลแต่ละรอบต่างกันมาก' if lv == 'พอใช้' and min(len(g['off']), len(g['on'])) >= GOOD_N else LEVEL_WHY[lv]
 
 
 LEVEL_WHY = {'ดี': 'ทำซ้ำฝั่งละ %d รอบขึ้นไปแล้ว' % GOOD_N, 'พอใช้': 'ทำซ้ำแล้ว แต่ยังน้อย',
@@ -229,6 +238,12 @@ def warnings_of(g):
         a, b = mr._mean(o, 'a0'), mr._mean(c, 'a0')
         if fin(a) and fin(b) and abs(a - b) / max(a, b) > ANGLE_WARN:
             w.append('มุมเริ่มไม่เท่ากัน: ปิด %s° · เปิด %s° (ฝั่งที่เริ่มแรงกว่าใช้เวลานานกว่าอยู่แล้ว)' % (js_fixed(a, 1), js_fixed(b, 1)))
+    for side, lo, hi, unit in spread(g):
+        t = '%sแต่ละรอบได้ไม่เท่ากันมาก (%s–%s %s) → เวลาเอาไปใช้ให้บอกเป็นช่วง อย่าใช้ค่าเฉลี่ยตัวเดียว' % (side, js_fixed(lo, 1), js_fixed(hi, 1), unit)
+        v = [float(x) for x in (o if side == SIDE[0] else c)['vmax_mms'] if fin(x)]
+        if g['kind'] != 'damp' and v and max(v) - min(v) >= 1:
+            t += ' · ความเร็วรถที่บอร์ดเลือกให้แต่ละรอบก็ไม่เท่ากัน (%s–%s mm/s)' % (js_fixed(min(v), 1), js_fixed(max(v), 1))
+        w.append(t)
     if g['kind'] != 'damp':
         a, b = mr._mean(o, 'vmax_mms'), mr._mean(c, 'vmax_mms')
         if fin(a) and fin(b) and abs(a - b) / max(a, b) > 0.10:
@@ -316,7 +331,7 @@ def fig_compare(pairs, path):
                 end = max([v] + pts)
                 ax.annotate(val_txt(v, est, m['unit']), (end, i + dy), xytext=(12, 0), textcoords='offset points', va='center', color=INK, fontsize=14)
                 top = max(top, end)
-            labs.append(cond_txt(g).replace(' · เริ่มแกว่ง', '\nเริ่มแกว่ง') + '\n' + m['txt'] + (' *' if g['cross'] else ''))
+            labs.append(cond_txt(g).replace(' · เริ่มแกว่ง', '\nเริ่มแกว่ง') + '\n' + main_txt(g) + (' *' if g['cross'] else ''))
         ax.set_yticks(range(len(labs)))
         ax.set_yticklabels(labs, color=INK)
         ax.set_ylim(len(labs) - 0.5, -0.5)
@@ -370,8 +385,9 @@ def run_result(r):
 def group_md(g, img):
     L = ['### %s' % KIND[g['kind']]['name'], '', '%s' % cond_txt(g), '']
     if g['pair']:
-        for m in compare(g):
+        for i, m in enumerate(compare(g)):
             if fin(m['off']) and fin(m['on']):
+                m['txt'] = main_txt(g) if i == 0 else m['txt']
                 t = '- %s: ปิดระบบ **%s** → เปิดระบบ **%s**' % (m['word'], val_txt(m['off'], m['est_off'], m['unit']), val_txt(m['on'], m['est_on'], m['unit']))
                 L.append(t + (' = **%s**' % m['txt'] if m['txt'] else ''))
                 if min(len(m['voff']), len(m['von'])) >= 2:
@@ -381,7 +397,7 @@ def group_md(g, img):
                 L.append('- %s: เทียบไม่ได้ เพราะฝั่ง%sหมดเวลาก่อนนิ่ง เลยไม่มีตัวเลข'
                          % (m['word'], 'ปิดระบบ' if not fin(m['off']) else 'เปิดระบบ'))
         lv = level(g)
-        L.append('- จำนวนรอบ: ปิด %d · เปิด %d → ความมั่นใจ **%s** (%s)' % (len(g['off']), len(g['on']), lv, LEVEL_WHY[lv]))
+        L.append('- จำนวนรอบ: ปิด %d · เปิด %d → ความมั่นใจ **%s** (%s)' % (len(g['off']), len(g['on']), lv, level_why(g)))
         L += ['- ⚠️ %s' % x for x in warnings_of(g)]
     else:
         md = 0 if len(g['off']) else 1
@@ -420,8 +436,10 @@ def readme(N, groups, imgs, has_cmp, problems):
             m = compare(g)[0]
             cell = ['%s %s' % (m['word'], val_txt(v, e, m['unit'])) if fin(v) else 'หมดเวลาก่อนนิ่ง'
                     for v, e in ((m['off'], m['est_off']), (m['on'], m['est_on']))]
+            for side, lo, hi, unit in spread(g):         # กระจายมาก → โชว์ช่วงคู่กับค่าเฉลี่ย
+                cell[0 if side == SIDE[0] else 1] += '<br>(แต่ละรอบ %s–%s)' % (js_fixed(lo, 1), js_fixed(hi, 1))
             rows.append(['%s<br>%s' % (KIND[g['kind']]['name'], cond_txt(g)), cell[0], cell[1],
-                         '**%s**%s' % (m['txt'] or 'เทียบไม่ได้', ' *' if g['cross'] else ''),
+                         '**%s**%s' % (main_txt(g) or 'เทียบไม่ได้', ' *' if g['cross'] else ''),
                          '%d / %d' % (len(g['off']), len(g['on'])), level(g)])
         L += mr.md_table(['การทดลอง', 'ปิดระบบ', 'เปิดระบบ', 'ผลต่าง', 'รอบ ปิด/เปิด', 'ความมั่นใจ'], rows) + ['']
         if any(g['cross'] for g in pairs):
@@ -455,7 +473,7 @@ def readme(N, groups, imgs, has_cmp, problems):
     L += mr.md_table(['เวลา', 'รอบ', 'ผล', 'เฟิร์มแวร์'], rows) + ['', '</details>', '']
     L += ['## อ่านยังไง', '',
           '- **นิ่งใน** (แบบสั่งหยุดอยู่กับที่) = ลูกตุ้มแกว่งไม่ถึงเกณฑ์ **และ** รถเกือบหยุดแล้วด้วย เลขนี้เลยมากกว่าตอนที่เส้นในกราฟเรียบ',
-          '- **ความมั่นใจ:** เบื้องต้น = มีฝั่งที่ทำแค่ 1 รอบ · พอใช้ = ฝั่งละ 2 รอบ · ดี = ฝั่งละ %d รอบขึ้นไป' % GOOD_N,
+          '- **ความมั่นใจ:** เบื้องต้น = มีฝั่งที่ทำแค่ 1 รอบ · พอใช้ = ฝั่งละ 2 รอบ หรือครบแล้วแต่ผลแต่ละรอบต่างกันเกิน %s เท่า · ดี = ฝั่งละ %d รอบขึ้นไป' % (js_num(SPREAD), GOOD_N),
           '- รอบที่มุมเริ่มแกว่งต่างกันเกิน 20% แยกเป็นคนละหัวข้อ ไม่เอามาเฉลี่ยรวมกัน',
           '- Test_14, Code_15, Code_16 นับเป็นรุ่นเดียวกัน เพราะโค้ดบอร์ดคุมมอเตอร์เหมือนกันทุกบรรทัด',
           '- ตารางเปิดใน Excel: [summary.csv](summary.csv) · ไฟล์ในโฟลเดอร์นี้สร้างอัตโนมัติจาก `data/` ห้ามแก้มือ', '']
@@ -465,11 +483,11 @@ def readme(N, groups, imgs, has_cmp, problems):
 def summary_rows(groups):
     out = []
     for g in groups:
-        for m in compare(g):
+        for i, m in enumerate(compare(g)):
             out.append({'การทดลอง': KIND[g['kind']]['name'], 'มวล_g': g['mass'], 'เชือก_cm': g['rope'] / 10.0 if g['rope'] is not None else None,
                         'จำนวนไปกลับ': g['trips'], 'เกณฑ์นิ่ง_deg': g['thr'], 'มุมเริ่ม_deg': rng(g['rows']['a0'], 1), 'ค่าที่วัด': m['word'], 'หน่วย': m['unit'],
                         'ปิดระบบ': round(m['off'], 3) if fin(m['off']) else None, 'เปิดระบบ': round(m['on'], 3) if fin(m['on']) else None,
-                        'ผลต่าง': m['txt'], 'รอบปิด': len(g['off']), 'รอบเปิด': len(g['on']), 'ความมั่นใจ': level(g) if g['pair'] else 'ยังไม่มีคู่',
+                        'ผลต่าง': main_txt(g) if i == 0 else m['txt'], 'รอบปิด': len(g['off']), 'รอบเปิด': len(g['on']), 'ความมั่นใจ': level(g) if g['pair'] else 'ยังไม่มีคู่',
                         'คนละรุ่นเฟิร์มแวร์': 'ใช่' if g['cross'] else '', 'รอบล่าสุด': mr.local_txt(g['last'])})
     return out
 
@@ -571,6 +589,12 @@ def selftest():
     ok('รอบเซนเซอร์ไม่ถูกเอามาเทียบ แต่ถูกบอกไว้', len(g) == 1 and not g[0]['pair'] and len(g[0]['failed']) == 1)
     g = make_groups(_fake([(100, 'damp', 0, 'Code_16', 10, 12, 12, 'ok'), (200, 'damp', 1, 'Code_16', 35, 4, 2, 'ok')]))
     ok('มุมเริ่มต่างกันมาก ไม่จับคู่กัน', len(g) == 2 and not any(x['pair'] for x in g))
+    g = make_groups(_fake([(i, 'shuttle_swung', m, 'Code_16', 15, 0, sa, 'ok') for i, (m, sa) in
+                           enumerate([(0, 8.5), (0, 17), (0, 8.6), (1, 1.3), (1, 1.3), (1, 1.3)], 100)]))
+    ok('ค่ากระจายมาก = ไม่ให้ระดับดี และบอกเป็นช่วง', len(g) == 1 and level(g[0]) == 'พอใช้' and any('8.5–17.0' in x for x in warnings_of(g[0])))
+    g = make_groups(_fake([(i, 'damp', m, 'Code_16', 10, sa, sa, 'ok') for i, (m, sa) in
+                           enumerate([(0, 12), (0, 12.3), (0, 12.1), (1, 0.7), (1, 1.1), (1, 0.9)], 100)]))
+    ok('ค่าเล็ก ๆ ต่างกันนิดเดียวไม่นับว่ากระจาย', level(g[0]) == 'ดี' and not spread(g[0]))
     ok('แย่ลงก็บอกตรง ๆ', ratio_txt(2, 4) == 'ช้าลง 2.0 เท่า' and reduce_txt(2, 3) == 'เพิ่มขึ้น 50%' and ratio_txt(10, 10.2) == 'พอ ๆ กัน')
     ok('ไม่มีข้อมูลเลยก็ไม่ล้ม', make_groups(prepare(gd._to_frame([]))) == [] and 'ยังไม่มีผล' in readme(prepare(gd._to_frame([])), [], {}, False, []))
     with tempfile.TemporaryDirectory() as d:

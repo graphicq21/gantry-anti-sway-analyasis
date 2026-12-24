@@ -18,6 +18,7 @@ import hashlib
 import math
 import os
 import platform
+import re
 import shutil
 import sys
 import tempfile
@@ -142,6 +143,8 @@ def cond_label(key, keys):
             parts.append('×%s' % js_num(v))
         elif k == 'fw':
             parts.append(str(v))
+        elif k == 'a0_grp':
+            parts.append('เริ่ม %s' % v if v else 'เริ่ม ?')
         elif k == 'thr_deg':
             parts.append('thr %s°' % js_num(v) if fin(v) else 'thr ?')
         elif k == 'hold_s':
@@ -204,7 +207,7 @@ def _kv(v):
 
 
 def _sortkey(k):
-    return tuple((0, '') if x is None else (1, str(x)) if isinstance(x, str) else (2, float(x)) for x in k)
+    return tuple((0, '') if x is None else (1, re.sub(r'^\d+', lambda m: m.group().zfill(4), str(x))) if isinstance(x, str) else (2, float(x)) for x in k)
 
 
 def _match(d, keys, key):
@@ -215,9 +218,46 @@ def _match(d, keys, key):
     return m
 
 
+ANGLE_SPAN = 1.2          # มุมเริ่มในกลุ่มเดียวกันต่างกันได้ไม่เกิน 20% ของมุมที่เล็กสุด
+
+
+def angle_groups(a):
+    """มุมเริ่ม (list) → หมายเลขกลุ่ม: เรียงจากน้อยไปมาก ขึ้นกลุ่มใหม่เมื่อเกิน ANGLE_SPAN เท่าของตัวแรกในกลุ่ม · ไม่รู้มุม = -1"""
+    order = sorted((v, i) for i, v in enumerate(a) if fin(v))
+    out, g, first = [-1] * len(a), -1, None
+    for v, i in order:
+        if first is None or v > first * ANGLE_SPAN + 1e-9:
+            g, first = g + 1, v
+        out[i] = g
+    return out
+
+
+def add_angle_groups(M):
+    """คอลัมน์ a0_grp = ช่วงมุมเริ่มของกลุ่ม เช่น "10°", "30–35°" (เฉพาะแบบที่เริ่มตอนแกว่ง) — เวลาหยุดแกว่งขึ้นกับมุมเริ่มมาก
+    เริ่ม 10° กับ 30° เอามาเฉลี่ย/ทดสอบรวมกันไม่ได้ · กลุ่มคิดในเงื่อนไขเดียวกัน (มวล·เชือก·รอบ) รวมทั้ง OFF และ ON"""
+    M['a0_grp'] = None
+    if not len(M):
+        return M
+    lab = pd.Series([None] * len(M), index=M.index, dtype=object)
+    for kind, col in (('swung', 'start_amp_deg'), ('damp', 'max_swing_moving_deg')):
+        d = M[M['test_group'] == KINDS[kind]['group']]
+        for _, g in d.groupby([d[k].map(_kv).astype(str) for k in KINDS[kind]['keys']], sort=True):
+            a = [float(v) for v in g[col]]
+            n = angle_groups(a)
+            for j in set(n):
+                idx = [i for i, x in zip(g.index, n) if x == j]
+                if j >= 0:
+                    v = [round(a[i]) for i, x in enumerate(n) if x == j]
+                    t = '%d°' % min(v) if min(v) == max(v) else '%d–%d°' % (min(v), max(v))
+                    for i in idx:
+                        lab[i] = t
+    M['a0_grp'] = lab
+    return M
+
+
 def group_keys(df, kind, fw_split, by_thr=False, split_settings=False):
     """keys = มวล·เชือก(·รอบ) แบบหน้าเว็บ (+ เฟิร์มแวร์) · by_thr = แยกตาม thr เสมอ (ตารางข้อมูลเก่า) ·
-    split_settings = แยกตาม thr / hold / การเข้าจังหวะ (sync) เฉพาะเมื่อข้อมูลชนิดนี้มีมากกว่า 1 ค่า (ตารางสถิติ + หัวข้อ 0)
+    split_settings = แยกตาม มุมเริ่ม / thr / hold / การเข้าจังหวะ (sync) เฉพาะเมื่อข้อมูลชนิดนี้มีมากกว่า 1 ค่า (ตารางสถิติ + หัวข้อ 0)
     เพราะเวลานิ่งขึ้นกับ thr/hold และ sync จงใจให้ OFF แกว่งแรงสุด → เอามาเฉลี่ย/ทดสอบรวมกันไม่ได้"""
     keys = list(KINDS[kind]['keys'])
     if fw_split:
@@ -225,9 +265,9 @@ def group_keys(df, kind, fw_split, by_thr=False, split_settings=False):
     if by_thr:
         keys = keys + ['thr_deg']
     if split_settings and len(df):
-        extra = ['thr_deg', 'hold_s'] + (['sync'] if kind != 'damp' else [])
+        extra = (['a0_grp'] if kind != 'still' else []) + ['thr_deg', 'hold_s'] + (['sync'] if kind != 'damp' else [])
         for k in extra:
-            if k not in keys and len(set(df[k].map(_kv))) > 1:
+            if k in df.columns and k not in keys and len(set(df[k].map(_kv))) > 1:
                 keys.append(k)
     if not len(df):
         return keys, []
@@ -257,6 +297,10 @@ def mix_notes(o, c, kind):
         vals = sx.clean(g[col]) if col in g.columns else np.zeros(0)
         if len(vals) and differs(float(vals.min()), float(vals.max())):
             out.append('%s ปน (OFF %s · ON %s %s)' % (lab, _rng(sx.clean(o[col]), dec), _rng(sx.clean(c[col]), dec), unit))
+    if kind != 'still' and 'a0_grp' in g.columns:
+        ag = set(x for x in g['a0_grp'].map(_kv) if x is not None)
+        if len(ag) > 1:
+            out.append('มุมเริ่มปน (%s) ดูตารางสถิติข้างล่างที่แยกตามมุมแล้ว' % ', '.join(sorted(ag, key=lambda x: _sortkey((x,)))))
     if kind != 'damp' and 'sync' in g.columns:
         sv = [x for x in g['sync'].map(_kv) if x is not None]
         if len(set(sv)) > 1:
@@ -271,7 +315,7 @@ def web_summary(df, kind, fw_split=False, by_thr=False):
     """ตารางสรุปแบบเดียวกับ renderSummary / renderSummarySwung / renderSummaryDamp ในหน้าเว็บ (index.html)
     df = แถวที่ valid แล้ว (end ok/timeout) → list ของ dict (ตัวเลข + ข้อความที่แสดงแบบเว็บ)"""
     d = _rows_for(df, kind).copy()
-    d['fw'] = d['firmware_b1'].fillna('(ไม่ระบุ)').astype(str) if len(d) else []
+    d['fw'] = d['firmware_b1'].map(lambda x: gd.family(x) or '(ไม่ระบุ)') if len(d) else []
     keys, uniq = group_keys(d, kind, fw_split, by_thr)
     out = []
     for key in uniq:
@@ -393,7 +437,7 @@ def stats_rows(df, kind, fw_split=False, scope='main'):
     """สถิติต่อเงื่อนไข · จัดกลุ่มละเอียดกว่าตารางแบบเว็บ: แยก thr / hold / เข้าจังหวะ ถ้าข้อมูลมีหลายค่า (group_keys split_settings)
     กลุ่มที่มีรอบหมดเวลาก่อนนิ่ง (~: เวลาเป็นค่าคาดการณ์ 2 จุด หรือไม่มีค่า) ของค่าเวลา → ไม่ทำ t-test/CI (ค่าถูกตัดตอน ไม่ใช่ค่าวัด)"""
     d = _rows_for(df, kind).copy()
-    d['fw'] = d['firmware_b1'].fillna('(ไม่ระบุ)').astype(str) if len(d) else []
+    d['fw'] = d['firmware_b1'].map(lambda x: gd.family(x) or '(ไม่ระบุ)') if len(d) else []
     keys, uniq = group_keys(d, kind, fw_split, split_settings=True)
     out = []
     for key in uniq:
@@ -422,7 +466,7 @@ def stats_rows(df, kind, fw_split=False, scope='main'):
     return out
 
 
-STATS_COLS = ['scope', 'test', 'cond', 'fw', 'mass_g', 'rope_mm', 'trips', 'thr_deg', 'hold_s', 'sync', 'metric', 'metric_th', 'unit',
+STATS_COLS = ['scope', 'test', 'cond', 'fw', 'mass_g', 'rope_mm', 'trips', 'a0_grp', 'thr_deg', 'hold_s', 'sync', 'metric', 'metric_th', 'unit',
               'role', 'n_off', 'mean_off', 'sd_off', 'ci_lo_off', 'ci_hi_off', 'n_on', 'mean_on', 'sd_on', 'ci_lo_on', 'ci_hi_on',
               'diff', 'pct_red', 'pct_red_lo', 'pct_red_hi', 'ratio', 'ratio_lo', 'ratio_hi', 't', 'df', 'p', 'g',
               'estimated_off', 'estimated_on', 'welch_why', 'ci_why', 'mix_note']
@@ -490,13 +534,13 @@ def _jit(n, w=0.10):
     return np.linspace(-w, w, n) if n > 1 else np.zeros(n)
 
 
-def dot_panel(ax, d, kind, conds, col, mode, ylabel, title, logy=False):
-    keys = KINDS[kind]['keys']
+def group_keys_of(d, keys):
+    return sorted(set(tuple(_kv(v) for v in row) for row in d[keys].itertuples(index=False, name=None)), key=_sortkey) if len(d) else []
+
+
+def dot_panel(ax, d, keys, conds, col, mode, ylabel, title, logy=False):
     for gi, key in enumerate(conds):
-        m = np.ones(len(d), bool)
-        for k, v in zip(keys, key):
-            m &= (d[k] == v).to_numpy()
-        g = _sel(d[m], mode)
+        g = _sel(d[_match(d, keys, key)], mode)
         for md, color, dx in ((0, OFF_C, -0.2), (1, ON_C, 0.2)):
             s = g[g['mode'] == md].sort_values(['epoch', 'uid'], kind='mergesort')
             y = s[col].to_numpy(float)
@@ -543,8 +587,10 @@ def legend_handles(est=False):
 
 
 def fig_kind(d, kind, path):
-    keys = KINDS[kind]['keys']
-    conds = sorted(set(d[list(keys)].apply(tuple, axis=1)), key=lambda k: tuple(float(x) for x in k)) if len(d) else []
+    keys = list(KINDS[kind]['keys'])
+    if kind != 'still' and 'a0_grp' in d.columns and len(set(d['a0_grp'].map(_kv))) > 1:
+        keys.append('a0_grp')                           # เริ่มคนละมุม → คนละช่องในรูป
+    conds = group_keys_of(d, keys)
     if not conds:
         return False
     panels = KINDS[kind]['metrics'][:3] if kind != 'still' else [KINDS[kind]['metrics'][i] for i in (0, 1, 3)]
@@ -554,7 +600,7 @@ def fig_kind(d, kind, path):
     for ax, (col, label, unit, mode, role) in zip(np.atleast_1d(axs), panels):
         vals = sx.clean(_sel(d, mode)[col])
         logy = unit == 's' and len(vals) and vals.min() > 0 and vals.max() / max(vals.min(), 1e-9) > 30
-        dot_panel(ax, d, kind, conds, col, mode, unit_name.get(unit, unit) + (' · สเกล log' if logy else ''), label, logy=bool(logy))
+        dot_panel(ax, d, keys, conds, col, mode, unit_name.get(unit, unit) + (' · สเกล log' if logy else ''), label, logy=bool(logy))
         if mode in ('set', 'sa') and (d['settle_type'].fillna(0).astype(int) == 2).any():
             any_est = True
     fig.suptitle('%s — OFF vs ON แยกตามเงื่อนไข (มวล · เชือก%s)' % (KINDS[kind]['title'], ' · จำนวนรอบ' if kind != 'damp' else ''),
@@ -955,7 +1001,8 @@ def _build_into(data_dir, out_dir, include_demo=False):
     R = ds.runs
     base = data_dir.parent
     M = R[R['in_main']].copy() if len(R) else R.copy()
-    M['fw'] = M['firmware_b1'].fillna('(ไม่ระบุ)').astype(str) if len(M) else []   # คีย์จัดกลุ่มเมื่อมีป้ายเฟิร์มแวร์มากกว่า 1 แบบ (ดู group_keys)
+    M['fw'] = M['firmware_b1'].map(lambda x: gd.family(x) or '(ไม่ระบุ)') if len(M) else []   # คีย์จัดกลุ่มเมื่อมีป้ายเฟิร์มแวร์มากกว่า 1 แบบ (ดู group_keys)
+    M = add_angle_groups(M)
     legacy = R[(R['source_kind'] == 'legacy') | R['era'].isin(gd.SIDE_ERAS)].copy() if len(R) else R.copy()
     fw_split = len(set(M['fw'])) > 1
     chk, qual, phys = run_trace_checks(R, base) if len(R) else (pd.DataFrame(columns=CHK_COLS), pd.DataFrame(columns=['uid']),
@@ -1355,6 +1402,12 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
             w('')
             L.extend(md_table(['uid', 'เหตุผล', 'โดย', 'วันที่', 'เจอในข้อมูล'], [[u, r_, b, d, 'ใช่' if h else 'ไม่เจอ'] for u, r_, b, d, h in ex]))
             w('')
+        if ds.fw_fixes:
+            w('แก้ป้ายเฟิร์มแวร์ที่บันทึกมาผิด (`data/firmware_corrections.csv` — ไฟล์ดิบใน `data/runs/` ไม่ถูกแก้):')
+            w('')
+            L.extend(md_table(['uid', 'ป้ายเดิม', 'ป้ายที่ถูก', 'หลักฐาน', 'โดย', 'วันที่', 'ใช้แล้ว'],
+                              [[u, o or '–', n, r_, b_, d, 'ใช่' if h else 'ไม่'] for u, o, n, r_, b_, d, h in ds.fw_fixes]))
+            w('')
         bad = R[~R['valid'] & ~R['excluded'] & (R['era'] == 'final')]
         if len(bad):
             w('รอบหลักที่จบไม่ครบ (ไม่เข้าตารางค่าเฉลี่ย แต่ **นับเป็นอัตราความล้มเหลว** ในหัวข้อ 0 และ 2–4 · '
@@ -1422,7 +1475,7 @@ def report_md(ds, R, M, legacy, S, ST, LS, chk, chk_main, qual, phys, figs, fw_s
             w('')
             continue
         w('**สถิติ OFF vs ON** (Welch t-test สองทาง · ลดลง % และ OFF/ON มีช่วงเชื่อมั่น 95% แบบ log-ratio t-interval (ค่าประมาณ) · '
-          'Hedges g บวก = ON น้อยกว่า OFF · **จัดกลุ่มละเอียดกว่าตารางแรก**: ถ้าในข้อมูลมี thr / hold / การเข้าจังหวะ มากกว่า 1 ค่า '
+          'Hedges g บวก = ON น้อยกว่า OFF · **จัดกลุ่มละเอียดกว่าตารางแรก**: ถ้าในข้อมูลมี มุมเริ่ม / thr / hold / การเข้าจังหวะ มากกว่า 1 ค่า '
           'จะแยกกลุ่มให้ เพราะเวลานิ่งขึ้นกับ thr/hold และ "เข้าจังหวะ" จงใจให้ OFF แกว่งแรงสุด):')
         w('')
         L.extend(stats_table_md(ST[k]))

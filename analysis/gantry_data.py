@@ -6,6 +6,7 @@
   data/runs/<YYYY-MM>/<NAME>.csv    กราฟของรอบนั้น ~50 Hz (มีเฉพาะบางรอบ) → has_trace / trace_path
   data/board/results.csv            สำเนาตารางผลในบอร์ดตอนส่งล่าสุด (เว็บสร้างจาก /api/results, 27 คอลัมน์) ใช้เฉพาะแถวที่ไม่มีไฟล์ .json
   data/legacy/*.csv                 ผลก่อนมี Code_16 (27 คอลัมน์เดียวกัน) → source_kind = legacy + ยุคเฟิร์มแวร์ (era) · เช็ก sha256 ทุกครั้ง
+  data/firmware_corrections.csv     แก้ป้ายเฟิร์มแวร์ที่บันทึกมาผิด (พร้อมหลักฐาน) — ข้อมูลดิบไม่ถูกแก้
   data/exclusions.csv               uid ที่ตัดออกจากการวิเคราะห์ (พร้อมเหตุผล) — ข้อมูลดิบไม่ถูกลบ · ทนไฟล์ ANSI/หัวคอลัมน์ต่างรูป
 
 ใช้ในโค้ด:   from gantry_data import load_all, load_trace
@@ -65,6 +66,17 @@ CFG_KEYS = ['spm', 'smin', 'smax', 'com', 'z1', 'wc', 'z2', 'alim', 'vlim', 'axi
 # Board1 ตัว final = Test_14 (= Code_15 = Code_16) บันทึกโค้ดเสร็จ 2026-12-21 23:11:56 (+07:00)
 # แถวที่บอร์ดบันทึกก่อนเวลานี้ "เป็นเฟิร์มแวร์ final ไม่ได้แน่นอน" → ไม่เข้าตารางหลัก
 FINAL_FW_SINCE = int(datetime(2026, 12, 21, 23, 11, 56, tzinfo=TZ).timestamp())
+
+# Board1 ที่ชื่อต่างกันแต่โค้ดเหมือนกันทุกบรรทัด → นับเป็นรุ่นเดียวกันตอนจัดกลุ่ม (ป้ายดิบในไฟล์ไม่ถูกแก้)
+SAME_FW = {'Test_14': 'Code_16', 'Code_15': 'Code_16', 'Code_16': 'Code_16'}
+
+
+def family(fw):
+    """ป้ายเฟิร์มแวร์ → ชื่อรุ่นที่ใช้จัดกลุ่ม ('' ถ้าไม่มีป้าย)"""
+    if fw is None or (isinstance(fw, float) and math.isnan(fw)) or not str(fw).strip():
+        return ''
+    return SAME_FW.get(str(fw).strip(), str(fw).strip())
+
 
 ERAS = {  # key: (ลำดับ, ชื่อที่แสดง, เทียบกับ final ได้ไหม, เหตุผลสั้น ๆ)
     'v7': (1, 'v7 (Test7_OK) · protocol 7', 'ไม่ได้',
@@ -243,6 +255,7 @@ class Dataset:
         self.orphans = []           # ไฟล์กราฟที่ไม่มีผลคู่กัน
         self.manifest = []          # (path, bytes, sha256) ของไฟล์ข้อมูลทุกไฟล์
         self.exclusions = []        # (uid, reason, excluded_by, date, matched)
+        self.fw_fixes = []          # (uid, ป้ายเดิม, ป้ายที่ถูก, reason, corrected_by, date, matched) จาก firmware_corrections.csv
         self.counts = {}            # จำนวนไฟล์/แถวที่อ่านจากแต่ละแหล่ง
         self.demo_dropped = 0          # จำนวนรอบ (uid ไม่ซ้ำ) จากโหมดจำลองที่ข้ามไป
         self.demo_files = 0            # จำนวนไฟล์/แถวจากโหมดจำลองที่ข้ามไป
@@ -454,6 +467,28 @@ def _read_exclusions(xp, ds):
     return ex
 
 
+def _read_fw_fixes(xp, ds):
+    """data/firmware_corrections.csv → {uid: (firmware_b1, reason, corrected_by, date)}
+    ใช้เมื่อป้ายเฟิร์มแวร์ที่บันทึกตอนเริ่มรอบผิด (พิมพ์ผิด/หน้าเว็บจำชื่อเก่า) — ไฟล์รอบใน runs/ ไม่ถูกแก้ แก้ป้ายตอนโหลดแทน"""
+    where = 'data/firmware_corrections.csv'
+    try:
+        rows = list(csv.DictReader(io.StringIO(xp.read_bytes().decode('utf-8-sig'), newline='')))
+    except (UnicodeDecodeError, csv.Error) as e:
+        ds.warn('อ่าน %s ไม่ได้ (%s) — ไม่ได้แก้ป้ายเฟิร์มแวร์รอบไหนเลย' % (where, e))
+        return {}
+    fx = {}
+    for r in rows:
+        r = {str(k or '').strip().lower(): (v or '').strip() if isinstance(v, str) or v is None else '' for k, v in r.items()}
+        u, fw = r.get('uid', ''), r.get('firmware_b1', '')
+        if not u or u.startswith('#'):
+            continue
+        if not UID_RE.match(u) or not fw:
+            ds.warn('%s มีบรรทัดที่ใช้ไม่ได้ (uid "%s", firmware_b1 "%s") — ข้ามบรรทัดนี้' % (where, u, fw))
+            continue
+        fx.setdefault(u, (fw, r.get('reason', ''), r.get('corrected_by', ''), r.get('date', '')))
+    return fx
+
+
 def load_all(data_dir=None, include_demo=False):
     """โหลดทุกแหล่งใน data_dir → Dataset (ไม่มีข้อมูลเลยก็ได้ ตารางว่าง)"""
     data_dir = Path(data_dir) if data_dir else DEFAULT_DATA
@@ -620,6 +655,17 @@ def load_all(data_dir=None, include_demo=False):
             else:
                 ds.orphans.append(rel(p, base))
                 ds.warn('ไฟล์กราฟ %s ไม่มีผลคู่กัน (ไม่มี .json และไม่เจอแถวผลที่ uid ตรงกัน) — ไม่ได้ใช้' % rel(p, base))
+
+    # ---- 4.5) แก้ป้ายเฟิร์มแวร์ที่บันทึกมาผิด (ก่อนตัดสินยุค) — เฉพาะรอบที่มีป้ายอยู่แล้ว ไม่ใช้เติมป้ายให้รอบที่ไม่มี
+    fp = data_dir / 'firmware_corrections.csv'
+    for u, (fw, reason, who, date) in (_read_fw_fixes(fp, ds) if fp.exists() else {}).items():
+        old = recs[u].get('firmware_b1') if u in recs else None
+        ok = bool(old) and recs[u].get('source_kind') == 'run_json'
+        ds.fw_fixes.append((u, old or '', fw, reason, who, date, ok))
+        if ok:
+            recs[u]['firmware_b1'] = fw
+        else:
+            ds.warn('data/firmware_corrections.csv: uid %s %s — ไม่ได้แก้ป้าย' % (u, 'ไม่มีป้ายเดิมให้แก้' if u in recs else 'ไม่เจอในข้อมูล'))
 
     # ---- 5) era ของแถวที่ไม่ใช่ legacy (สัญญาข้อมูลข้อ 8: ตารางหลักใช้เฉพาะรอบที่ "ประกาศเฟิร์มแวร์" ตอนเริ่มรอบ)
     for uid in order:
