@@ -1,0 +1,1 @@
+﻿uid,time_local,test_group,anti_sway,mass_g,rope_mm,in_main,source_kind,n_samples,t_first_s,t_last_s,dt_median_s,n_gaps,max_gap_s,lost_samples,coverage_pct,state_order_ok,legs_seen,rows_json,duration_json,file_matches_json,partial_start,late_start,segments,hold_inferred,x_vs_intv_rms_mm,x_vs_intv_max_mm,v_vs_a_median_abs,th_vs_om_rel_rms,n_checked,n_ok,n_bad,error

@@ -1,0 +1,873 @@
+﻿uid,era,source_kind,test_group,anti_sway,end_reason_name,check,ok,detail
+1797003113_2,v7,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=27.828 tt=47.096 set=1.0
+1797003113_2,v7,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=19.268 st=27.828 tt=47.096
+1797003113_2,v7,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003113_2,v7,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=47.1 tt=47.096
+1797003113_2,v7,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=8.15
+1797003160_3,v7,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797003160_3,v7,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797003160_3,v7,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797003160_3,v7,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797003160_3,v7,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=7.31
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.456 tt=27.098 set=1.0
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=26.642 st=0.456 tt=27.098
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=19.09 tt=27.098
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003239_4,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=10.24
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.616 tt=12.13 set=1.0
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.514 st=0.616 tt=12.13
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=5.09 tt=12.13
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003331_6,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=10.99
+1797003371_7,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=7.136 tt=7.136 set=1.0
+1797003371_7,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=7.136 tt=7.136
+1797003371_7,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003371_7,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=6.0 tt=7.136
+1797003371_7,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797003371_7,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=6.244 a0=6.24
+1797003371_7,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003519_8,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=5.598 tt=5.598 set=1.0
+1797003519_8,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=5.598 tt=5.598
+1797003519_8,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003519_8,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.99 tt=5.598
+1797003519_8,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797003519_8,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=11.483 a0=11.48
+1797003519_8,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003540_9,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.866 tt=1.866 set=1.0
+1797003540_9,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.866 tt=1.866
+1797003540_9,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003540_9,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.18 tt=1.866
+1797003540_9,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797003540_9,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=5.977 a0=5.98
+1797003540_9,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.526 tt=12.04 set=1.0
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.514 st=0.526 tt=12.04
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.42 tt=12.04
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003568_10,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.49
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.556 tt=12.008 set=1.0
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.452 st=0.556 tt=12.008
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.1 tt=12.008
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003748_11,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=5.25
+1797003771_12,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.9 tt=1.9 set=1.0
+1797003771_12,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.9 tt=1.9
+1797003771_12,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003771_12,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.49 tt=1.9
+1797003771_12,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797003771_12,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=5.528 a0=5.53
+1797003771_12,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797003813_13,v7,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=13.884 tt=13.884 set=1.0
+1797003813_13,v7,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=13.884 tt=13.884
+1797003813_13,v7,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797003813_13,v7,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.88 tt=13.884
+1797003813_13,v7,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797003813_13,v7,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=2.466 a0=2.47
+1797003813_13,v7,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=13.88 st=13.884
+1797003813_13,v7,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.754 tt=12.41 set=1.0
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.656 st=0.754 tt=12.41
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=8.07 tt=12.41
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797004035_14,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=3.45
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.514 set=1.0
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.514 st=0.0 tt=11.514
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.6 tt=11.514
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797004083_15,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=5.43
+1797004114_16,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.754 tt=1.754 set=1.0
+1797004114_16,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.754 tt=1.754
+1797004114_16,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004114_16,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.75 tt=1.754
+1797004114_16,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797004114_16,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=5.259 a0=5.26
+1797004114_16,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797004138_17,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=2.784 tt=2.784 set=1.0
+1797004138_17,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=2.784 tt=2.784
+1797004138_17,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004138_17,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.81 tt=2.784
+1797004138_17,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797004138_17,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=9.438 a0=9.44
+1797004138_17,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797004173_18,v7,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=14.938 tt=14.938 set=1.0
+1797004173_18,v7,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=14.938 tt=14.938
+1797004173_18,v7,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004173_18,v7,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=14.94 tt=14.938
+1797004173_18,v7,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797004173_18,v7,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=7.107 a0=7.11
+1797004173_18,v7,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=14.94 st=14.938
+1797004173_18,v7,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797004226_19,v7,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=12.48 tt=22.092 set=1.0
+1797004226_19,v7,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=9.612 st=12.48 tt=22.092
+1797004226_19,v7,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004226_19,v7,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=22.09 tt=22.092
+1797004226_19,v7,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=7.42
+1797004462_20,v7,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=13.886 tt=23.498 set=1.0
+1797004462_20,v7,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=9.612 st=13.886 tt=23.498
+1797004462_20,v7,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004462_20,v7,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=23.5 tt=23.498
+1797004462_20,v7,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=6.18
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.434 tt=11.948 set=1.0
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.514 st=0.434 tt=11.948
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.04 tt=11.948
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797004496_21,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=6.23
+1797254812_1,v7,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797254812_1,v7,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797254812_1,v7,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797254812_1,v7,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797254812_1,v7,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=2.23
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.278 set=1.0
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.278 st=0.0 tt=11.278
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=10.92 tt=11.278
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797323279_1,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=11.57
+1797323506_1,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.344 tt=3.344 set=1.0
+1797323506_1,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.344 tt=3.344
+1797323506_1,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797323506_1,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.34 tt=3.344
+1797323506_1,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797323506_1,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=13.053 a0=13.05
+1797323506_1,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797323572_2,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=12.16 tt=12.16 set=1.0
+1797323572_2,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=12.16 tt=12.16
+1797323572_2,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797323572_2,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=12.16 tt=12.16
+1797323572_2,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797323572_2,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=1.729 a0=1.73
+1797323572_2,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797323641_3,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.692 tt=3.692 set=1.0
+1797323641_3,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.692 tt=3.692
+1797323641_3,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797323641_3,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.37 tt=3.692
+1797323641_3,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797323641_3,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=13.733 a0=13.73
+1797323641_3,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.278 set=1.0
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.278 st=0.0 tt=11.278
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=10.88 tt=11.278
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797323707_4,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=13.08
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=2.206 tt=13.484 set=1.0
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.278 st=2.206 tt=13.484
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.48 tt=13.484
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797324234_5,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=2.57
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.278 set=1.0
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.278 st=0.0 tt=11.278
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=10.85 tt=11.278
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797324263_6,v7,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=12.32
+1797324495_7,v7,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.18 tt=4.18 set=1.0
+1797324495_7,v7,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.18 tt=4.18
+1797324495_7,v7,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797324495_7,v7,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.14 tt=4.18
+1797324495_7,v7,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797324495_7,v7,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=18.425 a0=18.43
+1797324495_7,v7,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797326397_2,v8,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797326397_2,v8,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797326397_2,v8,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797326397_2,v8,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797326397_2,v8,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.31
+1797326516_3,v8,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797326516_3,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797326516_3,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797326516_3,v8,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797326516_3,v8,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.57
+1797326569_4,v8,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797326569_4,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797326569_4,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797326569_4,v8,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797326569_4,v8,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.28
+1797326642_5,v8,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.788 tt=4.788 set=1.0
+1797326642_5,v8,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.788 tt=4.788
+1797326642_5,v8,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797326642_5,v8,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.41 tt=4.788
+1797326642_5,v8,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797326642_5,v8,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=20.476 a0=20.48
+1797326642_5,v8,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797326691_6,v8,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797326691_6,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797326691_6,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797326691_6,v8,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797326691_6,v8,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.38
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=29.902 set=1.0
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=29.902 st=0.0 tt=29.902
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=29.78 tt=29.902
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797326807_7,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.42
+1797326864_8,v8,legacy,shuttle_swung,ON,limit_switch,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797326864_8,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=6.0 set=0.0
+1797326864_8,v8,legacy,shuttle_swung,ON,limit_switch,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797326864_8,v8,legacy,shuttle_swung,ON,limit_switch,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=6.0
+1797326864_8,v8,legacy,shuttle_swung,ON,limit_switch,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.6
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.962 set=1.0
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.962 st=0.0 tt=12.962
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=12.8 tt=12.962
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327083_9,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.46
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.86 set=1.0
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.86 st=0.0 tt=12.86
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=12.71 tt=12.86
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327122_10,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.45
+1797327171_11,v8,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.496 tt=4.496 set=1.0
+1797327171_11,v8,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.496 tt=4.496
+1797327171_11,v8,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327171_11,v8,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.5 tt=4.496
+1797327171_11,v8,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797327171_11,v8,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=20.471 a0=20.47
+1797327171_11,v8,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327202_12,v8,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.364 tt=4.364 set=1.0
+1797327202_12,v8,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.364 tt=4.364
+1797327202_12,v8,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327202_12,v8,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.36 tt=4.364
+1797327202_12,v8,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797327202_12,v8,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=20.634 a0=20.63
+1797327202_12,v8,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=29.004 set=1.0
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=29.004 st=0.0 tt=29.004
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=28.86 tt=29.004
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327322_13,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=43.08
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.946 set=1.0
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=13.946 st=0.0 tt=13.946
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.66 tt=13.946
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327433_14,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=32.05
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.91 set=1.0
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=13.91 st=0.0 tt=13.91
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.73 tt=13.91
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327584_15,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.89
+1797327771_16,v8,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.716 tt=3.716 set=1.0
+1797327771_16,v8,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.716 tt=3.716
+1797327771_16,v8,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327771_16,v8,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.92 tt=3.716
+1797327771_16,v8,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797327771_16,v8,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=4.789 a0=4.79
+1797327771_16,v8,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327812_17,v8,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.598 tt=3.598 set=1.0
+1797327812_17,v8,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.598 tt=3.598
+1797327812_17,v8,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327812_17,v8,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.01 tt=3.598
+1797327812_17,v8,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797327812_17,v8,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=4.711 a0=4.71
+1797327812_17,v8,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.444 set=1.0
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.444 st=0.0 tt=12.444
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=12.33 tt=12.444
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797327865_18,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.94
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.504 set=1.0
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=26.504 st=0.0 tt=26.504
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=26.3 tt=26.504
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797328051_19,v8,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=37.74
+1797328189_20,v8,legacy,damp,OFF,timeout,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=218.491 tt=218.491 set=2.0
+1797328189_20,v8,legacy,damp,OFF,timeout,total = profile + settle,True,T=0.0 st=218.491 tt=218.491
+1797328189_20,v8,legacy,damp,OFF,timeout,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=1.0 set=2.0
+1797328189_20,v8,legacy,damp,OFF,timeout,settle แบบประมาณ → จบแบบหมดเวลา และ still_at = total,True,end=1.0 sa=218.49 tt=218.491
+1797328189_20,v8,legacy,damp,OFF,timeout,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797328189_20,v8,legacy,damp,OFF,timeout,damp: max_swing_moving = start_amp,True,mm=36.821 a0=36.82
+1797328189_20,v8,legacy,damp,OFF,timeout,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=218.49 st=218.491
+1797328189_20,v8,legacy,damp,OFF,timeout,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797328412_21,v8,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=85.748 tt=108.518 set=1.0
+1797328412_21,v8,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=22.77 st=85.748 tt=108.518
+1797328412_21,v8,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797328412_21,v8,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=108.52 tt=108.518
+1797328412_21,v8,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=37.8
+1797328628_22,v8,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=92.076 tt=110.504 set=1.0
+1797328628_22,v8,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=18.428 st=92.076 tt=110.504
+1797328628_22,v8,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797328628_22,v8,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=110.5 tt=110.504
+1797328628_22,v8,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=15.27
+1797328779_23,v8,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=102.876 tt=102.876 set=1.0
+1797328779_23,v8,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=102.876 tt=102.876
+1797328779_23,v8,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797328779_23,v8,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=102.88 tt=102.876
+1797328779_23,v8,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797328779_23,v8,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=15.332 a0=15.33
+1797328779_23,v8,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=102.88 st=102.876
+1797328779_23,v8,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797328879_24,v8,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=69.564 tt=69.564 set=1.0
+1797328879_24,v8,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=69.564 tt=69.564
+1797328879_24,v8,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797328879_24,v8,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=69.56 tt=69.564
+1797328879_24,v8,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797328879_24,v8,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=2.951 a0=2.95
+1797328879_24,v8,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=69.56 st=69.564
+1797328879_24,v8,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797329568_26,v8,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=76.728 tt=84.574 set=1.0
+1797329568_26,v8,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=7.846 st=76.728 tt=84.574
+1797329568_26,v8,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797329568_26,v8,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=84.57 tt=84.574
+1797329568_26,v8,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=4.81
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.446 set=1.0
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=26.446 st=0.0 tt=26.446
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.21 tt=26.446
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797333621_1,v9,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=50.11
+1797333714_2,v9,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=7.284 tt=7.284 set=1.0
+1797333714_2,v9,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=7.284 tt=7.284
+1797333714_2,v9,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797333714_2,v9,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.15 tt=7.284
+1797333714_2,v9,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797333714_2,v9,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=50.537 a0=50.54
+1797333714_2,v9,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797333771_3,v9,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=8.256 tt=8.256 set=1.0
+1797333771_3,v9,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=8.256 tt=8.256
+1797333771_3,v9,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797333771_3,v9,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.78 tt=8.256
+1797333771_3,v9,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797333771_3,v9,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=52.45 a0=52.45
+1797333771_3,v9,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.102 tt=11.488 set=1.0
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.386 st=0.102 tt=11.488
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.82 tt=11.488
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797333893_4,v9,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=51.64
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.608 tt=11.998 set=1.0
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.39 st=0.608 tt=11.998
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.18 tt=11.998
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797333955_5,v9,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=50.99
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.45 set=1.0
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=26.45 st=0.0 tt=26.45
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=7.41 tt=26.45
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797334123_6,v9,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=52.4
+1797334174_7,v9,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797334174_7,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797334174_7,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797334174_7,v9,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797334174_7,v9,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.3
+1797334229_8,v9,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=6.166 tt=6.166 set=1.0
+1797334229_8,v9,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=6.166 tt=6.166
+1797334229_8,v9,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797334229_8,v9,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.76 tt=6.166
+1797334229_8,v9,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797334229_8,v9,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=13.008 a0=13.01
+1797334229_8,v9,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797334345_9,v9,legacy,shuttle_still,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.358 set=1.0
+1797334345_9,v9,legacy,shuttle_still,ON,ok,total = profile + settle,True,T=11.358 st=0.0 tt=11.358
+1797334345_9,v9,legacy,shuttle_still,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797334345_9,v9,legacy,shuttle_still,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.35 tt=11.358
+1797334345_9,v9,legacy,shuttle_still,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797334345_9,v9,legacy,shuttle_still,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=1.48
+1797334431_10,v9,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=42.464 tt=51.658 set=1.0
+1797334431_10,v9,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=9.194 st=42.464 tt=51.658
+1797334431_10,v9,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797334431_10,v9,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=51.66 tt=51.658
+1797334431_10,v9,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.89
+1797348002_1,v9,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797348002_1,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797348002_1,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797348002_1,v9,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797348002_1,v9,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=23.61
+1797348306_2,v9,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797348306_2,v9,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797348306_2,v9,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797348306_2,v9,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797348306_2,v9,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=23.8
+1797348647_1,v9,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797348647_1,v9,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797348647_1,v9,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797348647_1,v9,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797348647_1,v9,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=27.66
+1797348792_2,v9,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797348792_2,v9,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797348792_2,v9,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797348792_2,v9,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797348792_2,v9,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=42.27
+1797348964_3,v9,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797348964_3,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797348964_3,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797348964_3,v9,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797348964_3,v9,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=50.24
+1797349298_4,v9,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797349298_4,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797349298_4,v9,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797349298_4,v9,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797349298_4,v9,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=29.33
+1797349372_5,v9,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=14.434 tt=14.434 set=1.0
+1797349372_5,v9,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=14.434 tt=14.434
+1797349372_5,v9,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797349372_5,v9,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=6.3 tt=14.434
+1797349372_5,v9,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797349372_5,v9,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=12.167 a0=12.17
+1797349372_5,v9,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797349504_6,v9,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=7.022 tt=7.022 set=1.0
+1797349504_6,v9,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=7.022 tt=7.022
+1797349504_6,v9,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797349504_6,v9,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.6 tt=7.022
+1797349504_6,v9,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797349504_6,v9,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=6.365 a0=6.37
+1797349504_6,v9,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.546 set=1.0
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.546 st=0.0 tt=12.546
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.48 tt=12.546
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797349580_7,v9,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=21.82
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.348 set=1.0
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.348 st=0.0 tt=12.348
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.5 tt=12.348
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797349797_1,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=4.81
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.984 tt=29.434 set=1.0
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=25.45 st=3.984 tt=29.434
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.51 tt=29.434
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797350142_2,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=3.92
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=25.456 set=1.0
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=25.456 st=0.0 tt=25.456
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.21 tt=25.456
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797350206_4,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=5.82
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.92 tt=4.92 set=1.0
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.92 tt=4.92
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.54 tt=4.92
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=6.021 a0=6.02
+1797350297_5,v9_or_t10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.02 set=1.0
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=26.02 st=0.0 tt=26.02
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.13 tt=26.02
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797350411_6,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=7.16
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=25.018 set=1.0
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=25.018 st=0.0 tt=25.018
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.47 tt=25.018
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797350792_1,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=4.97
+1797351035_2,v9_or_t10,legacy,shuttle_swung,OFF,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797351035_2,v9_or_t10,legacy,shuttle_swung,OFF,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797351035_2,v9_or_t10,legacy,shuttle_swung,OFF,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797351035_2,v9_or_t10,legacy,shuttle_swung,OFF,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=2.93
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.058 tt=4.058 set=1.0
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.058 tt=4.058
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.15 tt=4.058
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=2.938 a0=2.94
+1797351054_3,v9_or_t10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=10.4 set=1.0
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=10.4 st=0.0 tt=10.4
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.61 tt=10.4
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797351098_4,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=2.86
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.53 tt=3.53 set=1.0
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.53 tt=3.53
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.32 tt=3.53
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=4.152 a0=4.15
+1797352833_1,v9_or_t10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=7.698 tt=17.438 set=1.0
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=9.74 st=7.698 tt=17.438
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.03 tt=17.438
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797352914_2,v9_or_t10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=1.87
+1797353362_3,v9_or_t10,legacy,shuttle_still,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797353362_3,v9_or_t10,legacy,shuttle_still,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797353362_3,v9_or_t10,legacy,shuttle_still,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797353362_3,v9_or_t10,legacy,shuttle_still,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797353362_3,v9_or_t10,legacy,shuttle_still,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.06
+1797353392_4,v9_or_t10,legacy,shuttle_swung,ON,sensor,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797353392_4,v9_or_t10,legacy,shuttle_swung,ON,sensor,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=4.0 set=0.0
+1797353392_4,v9_or_t10,legacy,shuttle_swung,ON,sensor,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797353392_4,v9_or_t10,legacy,shuttle_swung,ON,sensor,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=4.0
+1797353392_4,v9_or_t10,legacy,shuttle_swung,ON,sensor,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=19.0
+1797353700_5,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797353700_5,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797353700_5,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797353700_5,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797353700_5,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=1.97
+1797353842_6,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797353842_6,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797353842_6,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797353842_6,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797353842_6,v9_or_t10,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=1.9
+1797353933_7,v9_or_t10,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797353933_7,v9_or_t10,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797353933_7,v9_or_t10,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797353933_7,v9_or_t10,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797353933_7,v9_or_t10,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=4.13
+1797514696_1,v10,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797514696_1,v10,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797514696_1,v10,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797514696_1,v10,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797514696_1,v10,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.9
+1797514756_2,v10,legacy,shuttle_still,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797514756_2,v10,legacy,shuttle_still,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797514756_2,v10,legacy,shuttle_still,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797514756_2,v10,legacy,shuttle_still,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797514756_2,v10,legacy,shuttle_still,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.77
+1797514843_3,v10,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797514843_3,v10,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797514843_3,v10,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797514843_3,v10,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797514843_3,v10,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=3.09
+1797514950_4,v10,legacy,shuttle_swung,ON,sensor,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797514950_4,v10,legacy,shuttle_swung,ON,sensor,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=4.0 set=0.0
+1797514950_4,v10,legacy,shuttle_swung,ON,sensor,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797514950_4,v10,legacy,shuttle_swung,ON,sensor,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=4.0
+1797514950_4,v10,legacy,shuttle_swung,ON,sensor,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=1.75
+1797514993_5,v10,legacy,shuttle_still,ON,sensor,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797514993_5,v10,legacy,shuttle_still,ON,sensor,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=4.0 set=0.0
+1797514993_5,v10,legacy,shuttle_still,ON,sensor,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797514993_5,v10,legacy,shuttle_still,ON,sensor,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=4.0
+1797514993_5,v10,legacy,shuttle_still,ON,sensor,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.28
+1797515071_6,v10,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797515071_6,v10,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797515071_6,v10,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797515071_6,v10,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797515071_6,v10,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=14.47
+1797515469_7,v10,legacy,shuttle_still,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=10.236 tt=21.892 set=1.0
+1797515469_7,v10,legacy,shuttle_still,OFF,ok,total = profile + settle,True,T=11.656 st=10.236 tt=21.892
+1797515469_7,v10,legacy,shuttle_still,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797515469_7,v10,legacy,shuttle_still,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=21.89 tt=21.892
+1797515469_7,v10,legacy,shuttle_still,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.36
+1797515523_8,v10,legacy,shuttle_swung,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797515523_8,v10,legacy,shuttle_swung,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797515523_8,v10,legacy,shuttle_swung,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797515523_8,v10,legacy,shuttle_swung,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797515523_8,v10,legacy,shuttle_swung,ON,user_stop,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=29.78
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.902 tt=12.354 set=1.0
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.452 st=0.902 tt=12.354
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=10.89 tt=12.354
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797516072_1,v10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=24.78
+1797516107_2,v10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.818 tt=1.818 set=1.0
+1797516107_2,v10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.818 tt=1.818
+1797516107_2,v10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797516107_2,v10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.15 tt=1.818
+1797516107_2,v10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797516107_2,v10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=14.831 a0=14.83
+1797516107_2,v10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797516212_3,v10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=2.512 tt=2.512 set=1.0
+1797516212_3,v10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=2.512 tt=2.512
+1797516212_3,v10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797516212_3,v10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.46 tt=2.512
+1797516212_3,v10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797516212_3,v10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=19.733 a0=19.73
+1797516212_3,v10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797516256_4,v10,legacy,damp,ON,user_stop,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797516256_4,v10,legacy,damp,ON,user_stop,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=2.0 set=0.0
+1797516256_4,v10,legacy,damp,ON,user_stop,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797516256_4,v10,legacy,damp,ON,user_stop,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797516256_4,v10,legacy,damp,ON,user_stop,damp: max_swing_moving = start_amp,True,mm=19.69 a0=19.69
+1797516256_4,v10,legacy,damp,ON,user_stop,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=2.0
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.504 set=1.0
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.504 st=0.0 tt=12.504
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.88 tt=12.504
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797516615_5,v10,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=32.73
+1797516714_6,v10,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.418 tt=3.418 set=1.0
+1797516714_6,v10,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.418 tt=3.418
+1797516714_6,v10,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797516714_6,v10,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.64 tt=3.418
+1797516714_6,v10,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797516714_6,v10,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=18.778 a0=18.78
+1797516714_6,v10,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797517716_1,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.994 tt=0.994 set=1.0
+1797517716_1,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=0.994 tt=0.994
+1797517716_1,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797517716_1,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.65 tt=0.994
+1797517716_1,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797517716_1,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=10.04 a0=10.04
+1797517716_1,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.668 set=1.0
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,total = profile + settle,True,T=26.668 st=0.0 tt=26.668
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.0 tt=26.668
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797517797_2,v10.1,legacy,shuttle_still,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.04
+1797517889_3,v10.1,legacy,shuttle_still,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=8.8 tt=32.832 set=1.0
+1797517889_3,v10.1,legacy,shuttle_still,OFF,ok,total = profile + settle,True,T=24.032 st=8.8 tt=32.832
+1797517889_3,v10.1,legacy,shuttle_still,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797517889_3,v10.1,legacy,shuttle_still,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=32.83 tt=32.832
+1797517889_3,v10.1,legacy,shuttle_still,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.05
+1797517965_4,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.812 tt=1.812 set=1.0
+1797517965_4,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.812 tt=1.812
+1797517965_4,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797517965_4,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.07 tt=1.812
+1797517965_4,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797517965_4,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=14.941 a0=14.94
+1797517965_4,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=26.668 set=1.0
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,total = profile + settle,True,T=26.668 st=0.0 tt=26.668
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.0 tt=26.668
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797518081_5,v10.1,legacy,shuttle_still,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.18
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=24.876 set=1.0
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=24.876 st=0.0 tt=24.876
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.09 tt=24.876
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797518230_6,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=14.84
+1797518693_1,v10.1,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=13.868 tt=35.22 set=1.0
+1797518693_1,v10.1,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=21.352 st=13.868 tt=35.22
+1797518693_1,v10.1,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797518693_1,v10.1,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=35.22 tt=35.22
+1797518693_1,v10.1,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=14.74
+1797518740_2,v10.1,legacy,shuttle_swung,ON,soft_limit,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1797518740_2,v10.1,legacy,shuttle_swung,ON,soft_limit,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=3.0 set=0.0
+1797518740_2,v10.1,legacy,shuttle_swung,ON,soft_limit,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1797518740_2,v10.1,legacy,shuttle_swung,ON,soft_limit,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=1.0 end=3.0
+1797518740_2,v10.1,legacy,shuttle_swung,ON,soft_limit,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=14.8
+1797518857_3,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=11.314 tt=11.314 set=1.0
+1797518857_3,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=11.314 tt=11.314
+1797518857_3,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797518857_3,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=10.92 tt=11.314
+1797518857_3,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797518857_3,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=14.808 a0=14.81
+1797518857_3,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519028_4,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.252 tt=4.252 set=1.0
+1797519028_4,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.252 tt=4.252
+1797519028_4,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519028_4,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.97 tt=4.252
+1797519028_4,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519028_4,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=29.477 a0=29.48
+1797519028_4,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=30.626 set=1.0
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=30.626 st=0.0 tt=30.626
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=20.94 tt=30.626
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519134_5,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=30.25
+1797519184_6,v10.1,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=16.52 tt=16.52 set=1.0
+1797519184_6,v10.1,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=16.52 tt=16.52
+1797519184_6,v10.1,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519184_6,v10.1,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=16.52 tt=16.52
+1797519184_6,v10.1,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519184_6,v10.1,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=30.164 a0=30.16
+1797519184_6,v10.1,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=16.52 st=16.52
+1797519184_6,v10.1,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797519239_7,v10.1,legacy,shuttle_still,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=10.16 tt=21.31 set=1.0
+1797519239_7,v10.1,legacy,shuttle_still,OFF,ok,total = profile + settle,True,T=11.15 st=10.16 tt=21.31
+1797519239_7,v10.1,legacy,shuttle_still,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519239_7,v10.1,legacy,shuttle_still,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=21.31 tt=21.31
+1797519239_7,v10.1,legacy,shuttle_still,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=1.06
+1797519279_8,v10.1,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=9.728 tt=18.418 set=1.0
+1797519279_8,v10.1,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=8.69 st=9.728 tt=18.418
+1797519279_8,v10.1,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519279_8,v10.1,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=18.42 tt=18.418
+1797519279_8,v10.1,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=30.14
+1797519671_9,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.274 tt=3.274 set=1.0
+1797519671_9,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.274 tt=3.274
+1797519671_9,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519671_9,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.88 tt=3.274
+1797519671_9,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519671_9,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=29.826 a0=29.83
+1797519671_9,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.482 set=1.0
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=13.482 st=0.0 tt=13.482
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=11.13 tt=13.482
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519765_10,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=29.88
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=11.852 set=1.0
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=11.852 st=0.0 tt=11.852
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.31 tt=11.852
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519814_11,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=19.77
+1797519865_12,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.048 tt=1.048 set=1.0
+1797519865_12,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.048 tt=1.048
+1797519865_12,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519865_12,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.62 tt=1.048
+1797519865_12,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519865_12,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=9.888 a0=9.89
+1797519865_12,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797519908_13,v10.1,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=8.906 tt=8.906 set=1.0
+1797519908_13,v10.1,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=8.906 tt=8.906
+1797519908_13,v10.1,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519908_13,v10.1,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=8.91 tt=8.906
+1797519908_13,v10.1,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519908_13,v10.1,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=9.888 a0=9.89
+1797519908_13,v10.1,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=8.91 st=8.906
+1797519908_13,v10.1,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797519957_14,v10.1,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=14.194 tt=14.194 set=1.0
+1797519957_14,v10.1,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=14.194 tt=14.194
+1797519957_14,v10.1,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797519957_14,v10.1,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=14.19 tt=14.194
+1797519957_14,v10.1,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797519957_14,v10.1,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=19.866 a0=19.87
+1797519957_14,v10.1,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=14.19 st=14.194
+1797519957_14,v10.1,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1797520033_15,v10.1,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=5.966 tt=13.94 set=1.0
+1797520033_15,v10.1,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=7.974 st=5.966 tt=13.94
+1797520033_15,v10.1,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520033_15,v10.1,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.94 tt=13.94
+1797520033_15,v10.1,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=19.82
+1797520082_16,v10.1,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=10.5 tt=18.488 set=1.0
+1797520082_16,v10.1,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=7.988 st=10.5 tt=18.488
+1797520082_16,v10.1,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520082_16,v10.1,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=18.49 tt=18.488
+1797520082_16,v10.1,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=29.74
+1797520170_17,v10.1,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=2.99 tt=43.228 set=1.0
+1797520170_17,v10.1,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=40.238 st=2.99 tt=43.228
+1797520170_17,v10.1,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520170_17,v10.1,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=43.23 tt=43.228
+1797520170_17,v10.1,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=39.88
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=57.726 set=1.0
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=57.726 st=0.0 tt=57.726
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=34.93 tt=57.726
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797520320_18,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=39.85
+1797520473_19,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.974 tt=3.974 set=1.0
+1797520473_19,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.974 tt=3.974
+1797520473_19,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520473_19,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.62 tt=3.974
+1797520473_19,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797520473_19,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=39.818 a0=39.82
+1797520473_19,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.21 tt=12.796 set=1.0
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.586 st=0.21 tt=12.796
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=11.42 tt=12.796
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797520516_20,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=9.84
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.242 set=1.0
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,total = profile + settle,True,T=13.242 st=0.0 tt=13.242
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.0 tt=13.242
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797520539_21,v10.1,legacy,shuttle_still,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.07
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.016 set=1.0
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=13.016 st=0.0 tt=13.016
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.58 tt=13.016
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797520561_22,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=37.1
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.926 set=1.0
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.926 st=0.0 tt=12.926
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.87 tt=12.926
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797521208_1,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=24.99
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.716 set=1.0
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.716 st=0.0 tt=12.716
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.88 tt=12.716
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797521255_2,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.15
+1797521279_3,v10.1,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.19 tt=4.19 set=1.0
+1797521279_3,v10.1,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.19 tt=4.19
+1797521279_3,v10.1,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797521279_3,v10.1,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.51 tt=4.19
+1797521279_3,v10.1,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797521279_3,v10.1,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=29.881 a0=29.88
+1797521279_3,v10.1,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.94 set=1.0
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=12.94 st=0.0 tt=12.94
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.9 tt=12.94
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797521454_4,v10.1,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.11
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=16.936 set=1.0
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=16.936 st=0.0 tt=16.936
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=13.0 tt=16.936
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797862374_1,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=20.28
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=14.61 set=1.0
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=14.61 st=0.0 tt=14.61
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.88 tt=14.61
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797862642_3,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.54
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=14.244 set=1.0
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=14.244 st=0.0 tt=14.244
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=3.27 tt=14.244
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797862884_4,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.28
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=13.964 set=1.0
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=13.964 st=0.0 tt=13.964
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.97 tt=13.964
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797862960_5,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.51
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.462 tt=16.526 set=1.0
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=16.064 st=0.462 tt=16.526
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.14 tt=16.526
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797863027_6,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.53
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=2.136 tt=18.876 set=1.0
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,total = profile + settle,True,T=16.74 st=2.136 tt=18.876
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=16.59 tt=18.876
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797863213_7,v11,legacy,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.27
+1797863327_8,v11,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=58.66 tt=69.258 set=1.0
+1797863327_8,v11,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=10.598 st=58.66 tt=69.258
+1797863327_8,v11,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863327_8,v11,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=69.26 tt=69.258
+1797863327_8,v11,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.63
+1797863487_9,v11,legacy,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=54.632 tt=65.138 set=1.0
+1797863487_9,v11,legacy,shuttle_swung,OFF,ok,total = profile + settle,True,T=10.506 st=54.632 tt=65.138
+1797863487_9,v11,legacy,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863487_9,v11,legacy,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=65.14 tt=65.138
+1797863487_9,v11,legacy,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=25.4
+1797863571_10,v11,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=4.528 tt=4.528 set=1.0
+1797863571_10,v11,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=4.528 tt=4.528
+1797863571_10,v11,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863571_10,v11,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=4.06 tt=4.528
+1797863571_10,v11,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797863571_10,v11,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=30.11 a0=30.11
+1797863571_10,v11,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797863642_11,v11,legacy,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=1.986 tt=1.986 set=1.0
+1797863642_11,v11,legacy,damp,ON,ok,total = profile + settle,True,T=0.0 st=1.986 tt=1.986
+1797863642_11,v11,legacy,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863642_11,v11,legacy,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.43 tt=1.986
+1797863642_11,v11,legacy,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797863642_11,v11,legacy,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=10.007 a0=10.01
+1797863642_11,v11,legacy,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1797863719_12,v11,legacy,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=37.226 tt=37.226 set=1.0
+1797863719_12,v11,legacy,damp,OFF,ok,total = profile + settle,True,T=0.0 st=37.226 tt=37.226
+1797863719_12,v11,legacy,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1797863719_12,v11,legacy,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=37.23 tt=37.226
+1797863719_12,v11,legacy,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1797863719_12,v11,legacy,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=10.067 a0=10.07
+1797863719_12,v11,legacy,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=37.23 st=37.226
+1797863719_12,v11,legacy,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0

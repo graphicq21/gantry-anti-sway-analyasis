@@ -1,0 +1,64 @@
+# ข้อมูลใหม่เข้า repo (หน้าเว็บส่งขึ้นมา / UPLOAD_DATA.bat / แก้สคริปต์ / มีคนแก้ results/ เอง) → ทดสอบตัวเอง → คำนวณผลใหม่ทั้งหมด → commit results/ ให้เอง
+# ผลใน results/ สร้างจาก data/ ด้วยสคริปต์ใน analysis/ บนเครื่องสะอาดของ GitHub และเก็บ log ไว้ทุกครั้ง
+# (ระบบนี้เจ้าของ repo แก้ได้เอง จึงไม่ใช่ "คนกลางอิสระ" — แต่ใครก็รันซ้ำแล้วเทียบผลได้)
+name: analyze
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'analysis/**'
+      - 'results/**'              # มีคนแก้ผลเองด้วยมือ → สร้างใหม่ทับให้ตรงกับข้อมูล (commit ของบอทมี [skip ci] จึงไม่วนซ้ำ)
+      - '.github/workflows/analyze.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analyze
+  cancel-in-progress: true     # ข้อมูลเข้าติด ๆ กันหลายรอบ → คำนวณแค่ชุดล่าสุด
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main              # ใช้ข้อมูลล่าสุดเสมอ (ไม่ใช่แค่ commit ที่ปลุก)
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: analysis/requirements.txt
+
+      - name: install (เวอร์ชันที่ล็อกไว้)
+        run: pip install -r analysis/requirements.txt
+
+      - name: self-tests (ต้องผ่านก่อนถึงจะสร้างรายงาน)
+        run: |
+          python analysis/stats.py
+          python analysis/metrics.py
+
+      - name: analyse (data/ -> results/)
+        run: python analysis/make_report.py
+
+      - name: commit results/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A results
+          if git diff --cached --quiet; then echo "results/ ไม่เปลี่ยน"; exit 0; fi
+          git commit -m "ผลวิเคราะห์อัตโนมัติจากข้อมูลล่าสุด (${GITHUB_SHA::7}) [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase; then
+              git push && exit 0
+            else
+              git rebase --abort || true      # ชนกันจริง (มีคนแก้ results/ พร้อมกัน) → ไม่ค้างกลาง rebase · push ครั้งหน้าจะสร้างใหม่ทั้งชุด
+            fi
+            sleep 5
+          done
+          exit 1

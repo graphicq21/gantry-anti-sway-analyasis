@@ -1,0 +1,9 @@
+# เก็บไบต์ของไฟล์ข้อมูลตามจริง (BOM + CRLF ที่ Excel ต้องใช้) ไม่ให้ git แปลงท้ายบรรทัด
+data/** -text
+results/tables/** -text
+*.bat text eol=crlf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.png binary
+*.ttf binary

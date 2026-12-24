@@ -1,0 +1,6 @@
+# เวอร์ชันที่ล็อกไว้ → ข้อมูลเดิม + โค้ดเดิม + ไลบรารีเดิม = ตัวเลขเดิม · ไม่ใช้ scipy
+# ทดสอบในเครื่องด้วย Python 3.13 · ทั้งสามตัวมี wheel สำหรับ Python 3.12 (Linux) ที่ GitHub Actions ใช้
+# อัปเกรดเมื่อไร: เปลี่ยนเลขที่นี่ แล้วรัน python analysis/stats.py, python analysis/metrics.py และเทียบ results/ ก่อน/หลัง
+numpy==2.5.1
+pandas==3.0.5
+matplotlib==3.11.2
