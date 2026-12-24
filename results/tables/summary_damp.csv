@@ -1,2 +1,2 @@
 ﻿mass_g,rope_mm,n_off,n_on,start_off,start_on,settle_off,settle_on,faster_x,overshoot_on,estimated_off,estimated_on,thr_values,note
-100,150,3,2,10.116333,10.174,12.222667,0.968,12.626722,20.065,,,1,
+100,150,2,2,10.1405,10.174,12.142,0.968,12.543388,20.065,,,1,
