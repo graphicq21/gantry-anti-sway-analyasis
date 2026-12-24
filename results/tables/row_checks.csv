@@ -1096,3 +1096,34 @@
 1798134497_17,final,run_json,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=1.29 tt=11.082
 1798134497_17,final,run_json,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
 1798134497_17,final,run_json,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=15.2
+1798134531_18,final,run_json,shuttle_swung,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=8.38 tt=16.722 set=1.0
+1798134531_18,final,run_json,shuttle_swung,OFF,ok,total = profile + settle,True,T=8.342 st=8.38 tt=16.722
+1798134531_18,final,run_json,shuttle_swung,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798134531_18,final,run_json,shuttle_swung,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=16.72 tt=16.722
+1798134531_18,final,run_json,shuttle_swung,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=15.18
+1798134571_19,final,run_json,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.97 tt=0.97 set=1.0
+1798134571_19,final,run_json,damp,ON,ok,total = profile + settle,True,T=0.0 st=0.97 tt=0.97
+1798134571_19,final,run_json,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798134571_19,final,run_json,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.75 tt=0.97
+1798134571_19,final,run_json,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1798134571_19,final,run_json,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=10.128 a0=10.13
+1798134571_19,final,run_json,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1798134604_20,final,run_json,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=12.288 tt=12.288 set=1.0
+1798134604_20,final,run_json,damp,OFF,ok,total = profile + settle,True,T=0.0 st=12.288 tt=12.288
+1798134604_20,final,run_json,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798134604_20,final,run_json,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=12.29 tt=12.288
+1798134604_20,final,run_json,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1798134604_20,final,run_json,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=10.143 a0=10.14
+1798134604_20,final,run_json,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=12.29 st=12.288
+1798134604_20,final,run_json,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.0 fe=0.0
+1798134644_21,final,run_json,shuttle_still,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=0.0 tt=12.34 set=1.0
+1798134644_21,final,run_json,shuttle_still,ON,ok,total = profile + settle,True,T=12.34 st=0.0 tt=12.34
+1798134644_21,final,run_json,shuttle_still,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798134644_21,final,run_json,shuttle_still,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=0.0 tt=12.34
+1798134644_21,final,run_json,shuttle_still,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1798134644_21,final,run_json,shuttle_still,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.2
+1798134665_22,final,run_json,shuttle_still,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=8.242 tt=19.18 set=1.0
+1798134665_22,final,run_json,shuttle_still,OFF,ok,total = profile + settle,True,T=10.938 st=8.242 tt=19.18
+1798134665_22,final,run_json,shuttle_still,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798134665_22,final,run_json,shuttle_still,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=19.18 tt=19.18
+1798134665_22,final,run_json,shuttle_still,OFF,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=False a0=0.01
