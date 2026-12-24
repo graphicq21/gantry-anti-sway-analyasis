@@ -1,3 +1,5 @@
 ﻿uid,time_local,test_group,anti_sway,mass_g,rope_mm,in_main,source_kind,n_samples,t_first_s,t_last_s,dt_median_s,n_gaps,max_gap_s,lost_samples,coverage_pct,state_order_ok,legs_seen,rows_json,duration_json,file_matches_json,partial_start,late_start,segments,hold_inferred,x_vs_intv_rms_mm,x_vs_intv_max_mm,v_vs_a_median_abs,th_vs_om_rel_rms,n_checked,n_ok,n_bad,error
-1798121393_2,2026-12-24T21:09:53+07:00,damp,OFF,100,150,True,run_json,669,0.016,13.376,0.02,0,0.02,0,100,True,0,671,13.376,False,False,False,1,,0.0,0.0,0,0.074569,12,10,2,
-1798121478_3,2026-12-24T21:11:18+07:00,shuttle_still,OFF,100,150,True,run_json,914,0.012,18.272,0.02,0,0.02,0,100,True,2,916,18.272,False,False,False,1,,0.005442,0.053,4,0.075072,11,11,0,
+1798121361_1,2026-12-24T21:09:21+07:00,damp,ON,100,150,True,run_json,98,0.018,1.958,0.02,0,0.02,0,100,True,0,98,1.958,True,False,False,1,,0.008302,0.038,1.5,0.069271,12,12,0,
+1798121393_2,2026-12-24T21:09:53+07:00,damp,OFF,100,150,True,run_json,669,0.016,13.376,0.02,0,0.02,0,100,True,0,671,13.376,False,False,False,1,,0.0,0.0,0.0,0.074569,12,10,2,
+1798121478_3,2026-12-24T21:11:18+07:00,shuttle_still,OFF,100,150,True,run_json,914,0.012,18.272,0.02,0,0.02,0,100,True,2,916,18.272,False,False,False,1,,0.005442,0.053,4.0,0.075072,11,11,0,
+1798121552_4,2026-12-24T21:12:32+07:00,damp,ON,100,150,True,run_json,98,0.016,1.956,0.02,0,0.02,0,100,True,0,98,1.956,True,False,False,1,,0.007621,0.028,1.5,0.08754,12,10,2,

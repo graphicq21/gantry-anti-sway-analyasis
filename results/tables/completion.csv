@@ -1,3 +1,4 @@
 ﻿test,cond,mass_g,rope_mm,trips,anti_sway,runs,valid,excluded,ok,timeout,user_stop,soft_limit,sensor,not_still,limit_switch,other
 still,100 g · 15 cm · ×1,100,150,1,OFF,1,1,0,1,0,0,0,0,0,0,0
 damp,100 g · 15 cm,100,150,,OFF,1,1,0,1,0,0,0,0,0,0,0
+damp,100 g · 15 cm,100,150,,ON,2,2,0,2,0,0,0,0,0,0,0
