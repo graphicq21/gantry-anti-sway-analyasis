@@ -1004,3 +1004,11 @@
 1798131237_3,final,run_json,shuttle_swung,OFF,sensor,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=4.0 set=0.0
 1798131237_3,final,run_json,shuttle_swung,OFF,sensor,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
 1798131237_3,final,run_json,shuttle_swung,OFF,sensor,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=35.49
+1798131304_4,final,run_json,damp,OFF,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=23.098 tt=23.098 set=1.0
+1798131304_4,final,run_json,damp,OFF,ok,total = profile + settle,True,T=0.0 st=23.098 tt=23.098
+1798131304_4,final,run_json,damp,OFF,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798131304_4,final,run_json,damp,OFF,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=23.1 tt=23.098
+1798131304_4,final,run_json,damp,OFF,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1798131304_4,final,run_json,damp,OFF,ok,damp: max_swing_moving = start_amp,True,mm=35.411 a0=35.41
+1798131304_4,final,run_json,damp,OFF,ok,damp OFF: still_at = settle (รถจอด เงื่อนไขความเร็วไม่มีผล),True,sa=23.1 st=23.098
+1798131304_4,final,run_json,damp,OFF,ok,"damp OFF: รถไม่ขยับ (overshoot ≈ 0, final_err ≈ 0)",True,ov=0.01 fe=0.0
