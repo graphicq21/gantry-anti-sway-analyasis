@@ -1,0 +1,168 @@
+{
+  "format": "gantry-run/1",
+  "uid": "1798121704_8",
+  "name": "20261224-211504_shuttle_ON_m100_L150_run8",
+  "demo": false,
+  "time": {
+    "epoch": 1798121704,
+    "local": "2026-12-24T21:15:04+07:00",
+    "utc": "2026-12-24T14:15:04Z",
+    "meaning": "board record time = end of run"
+  },
+  "result": {
+    "i": 7,
+    "ep": 1798121704,
+    "run": 8,
+    "mode": 1,
+    "set": 1,
+    "end": 0,
+    "sl": 0,
+    "m": 100,
+    "r": 150,
+    "tr": 2,
+    "d": 295,
+    "v": 57.9,
+    "a": 800,
+    "T": 12.47,
+    "mm": 0.731,
+    "ma": 0.281,
+    "st": 0,
+    "tt": 12.47,
+    "fe": -0.76,
+    "ov": 1.63,
+    "th": 1,
+    "ac": 480,
+    "o": 24,
+    "n": 1,
+    "a0": 0.18,
+    "sa": 0
+  },
+  "labels": {
+    "test": "shuttle",
+    "anti_sway": "ON",
+    "swung": false,
+    "sync": true,
+    "wait": false,
+    "settle_type": "measured",
+    "end_reason": "ok",
+    "mass_g": 100,
+    "rope_mm": 150,
+    "trips": 1,
+    "trial": 2
+  },
+  "command": {
+    "mode": 1,
+    "mass": "100",
+    "rope": "150",
+    "trial": "2",
+    "trips": "1",
+    "vmax": "70",
+    "amax": "800",
+    "dwell": "1",
+    "sync": 1,
+    "wait": 0,
+    "thr": "1",
+    "hold": "1",
+    "tout": "40",
+    "ends": [
+      15,
+      310
+    ]
+  },
+  "config": {
+    "spm": 160,
+    "smin": -5,
+    "smax": 330,
+    "com": 2,
+    "z1": 0.95,
+    "wc": 0.5,
+    "z2": 0.9,
+    "alim": 800,
+    "vlim": 480,
+    "axis": 3,
+    "ginv": 0,
+    "dinv": 0,
+    "lim": 1,
+    "ppr": 800,
+    "rpm": 780,
+    "emar": 20,
+    "ts": 1,
+    "swmax": 80,
+    "auto": 1,
+    "av": [
+      -0.132,
+      -0.041,
+      0.99
+    ],
+    "cv": 7,
+    "cal": [
+      [
+        200,
+        150,
+        207,
+        196,
+        100
+      ],
+      [
+        100,
+        150,
+        152,
+        158,
+        100
+      ],
+      [
+        500,
+        150,
+        151,
+        154,
+        100
+      ],
+      [
+        500,
+        200,
+        232,
+        241,
+        100
+      ],
+      [
+        100,
+        200,
+        149,
+        204,
+        100
+      ]
+    ]
+  },
+  "config_source": "run_start",
+  "trace": {
+    "file": "20261224-211504_shuttle_ON_m100_L150_run8.csv",
+    "rows": 673,
+    "rate_hz": 50,
+    "duration_s": 13.45,
+    "t0_wall_epoch": 1798121697.89,
+    "first_seen_wall_epoch": 1798121698.04,
+    "columns": [
+      "t_s",
+      "x_mm",
+      "v_mms",
+      "theta_deg",
+      "omega_dps",
+      "amp_deg",
+      "a_mms2",
+      "state",
+      "leg",
+      "parked",
+      "to_a",
+      "theta_y_deg",
+      "amp_y_deg"
+    ]
+  },
+  "source": {
+    "web_build": "Code_16",
+    "protocol": 12,
+    "firmware_b1": "Test_14",
+    "firmware_source": "run_start",
+    "exported_at": "2026-12-24T21:15:21+07:00",
+    "exporter": "web-github"
+  }
+}
