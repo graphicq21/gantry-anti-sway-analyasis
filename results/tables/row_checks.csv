@@ -1000,3 +1000,7 @@
 1798130963_2,final,run_json,shuttle_swung,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.43 tt=12.692
 1798130963_2,final,run_json,shuttle_swung,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
 1798130963_2,final,run_json,shuttle_swung,ON,ok,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=35.36
+1798131237_3,final,run_json,shuttle_swung,OFF,sensor,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=-1.0 tt=-1.0 set=0.0
+1798131237_3,final,run_json,shuttle_swung,OFF,sensor,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=4.0 set=0.0
+1798131237_3,final,run_json,shuttle_swung,OFF,sensor,จบแบบอื่น → settle/total/still_at = −1,True,set=0.0 st=-1.0 tt=-1.0 sa=-1.0
+1798131237_3,final,run_json,shuttle_swung,OFF,sensor,ไป-กลับ: swung = 1 ⇔ แกว่งตอนออกตัว ≥ 1.5°,True,swung=True a0=35.49
