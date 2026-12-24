@@ -987,3 +987,10 @@
 1798129534_3,final,run_json,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
 1798129534_3,final,run_json,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=30.227 a0=30.23
 1798129534_3,final,run_json,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
+1798130661_1,final,run_json,damp,ON,ok,settle −1 ⇔ total −1 ⇔ settle_type none,True,st=3.964 tt=3.964 set=1.0
+1798130661_1,final,run_json,damp,ON,ok,total = profile + settle,True,T=0.0 st=3.964 tt=3.964
+1798130661_1,final,run_json,damp,ON,ok,จบแบบนิ่งแล้ว ⇔ settle_type = measured,True,end=0.0 set=1.0
+1798130661_1,final,run_json,damp,ON,ok,นิ่งแล้ว → 0 ≤ still_at ≤ total,True,sa=2.06 tt=3.964
+1798130661_1,final,run_json,damp,ON,ok,"damp: profile = 0, dist = 0, trips = 0, swung = 0",True,T=0.0 d=0.0 n=0.0 swung=False
+1798130661_1,final,run_json,damp,ON,ok,damp: max_swing_moving = start_amp,True,mm=30.323 a0=30.32
+1798130661_1,final,run_json,damp,ON,ok,เปิดระบบ: soft_limit = 1 ⇔ จบแบบชนขอบ,True,sl=0.0 end=0.0
